@@ -1,0 +1,1565 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLN122 — Kinh tế Chính trị Mác-Lênin | Tài liệu học tập trực quan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="hamburger" id="hamburger" aria-label="Mở menu">
+  <span></span><span></span><span></span>
+</button>
+<div class="overlay" id="overlay"></div>
+
+<div class="layout">
+
+  <!-- ===================== SIDEBAR ===================== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__header">
+      <div class="sidebar__logo">MLN122 · KTCT Mác-Lênin</div>
+      <div class="sidebar__title">Tài liệu học tập trực quan</div>
+      <div class="sidebar__search">
+        <span class="sidebar__search-icon">🔍</span>
+        <input type="text" id="sidebar-search" class="sidebar__search-input" placeholder="Tìm chương, bài, từ khóa...">
+      </div>
+    </div>
+
+    <div class="sidebar__progress">
+      <div class="progress__label">
+        <span>Tiến độ học tập</span>
+        <span id="progress-pct">0%</span>
+      </div>
+      <div class="progress__bar-track">
+        <div class="progress__bar-fill" id="progress-fill" style="width:0%"></div>
+      </div>
+      <div class="progress__label" style="margin-top:4px;margin-bottom:0;">
+        <span id="progress-count">0/18</span>
+        <span>bài đã học</span>
+      </div>
+    </div>
+
+    <nav class="sidebar__nav">
+
+      <div class="nav-chapter">
+        <button class="nav-chapter__toggle">
+          <span class="nav-chapter__num">1</span>
+          <span class="nav-chapter__label">Đối tượng, PP nghiên cứu &amp; Chức năng</span>
+          <span class="nav-chapter__arrow">▶</span>
+        </button>
+        <div class="nav-chapter__lessons">
+          <a href="#c1-b1" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 1: Sự hình thành &amp; phát triển</a>
+          <a href="#c1-b2" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 2: Đối tượng, mục đích, PP nghiên cứu</a>
+          <a href="#c1-b3" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 3: Chức năng của KTCT</a>
+        </div>
+      </div>
+
+      <div class="nav-chapter">
+        <button class="nav-chapter__toggle">
+          <span class="nav-chapter__num">2</span>
+          <span class="nav-chapter__label">Hàng hóa, Thị trường &amp; Chủ thể</span>
+          <span class="nav-chapter__arrow">▶</span>
+        </button>
+        <div class="nav-chapter__lessons">
+          <a href="#c2-b1" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 1: Sản xuất hàng hóa &amp; hàng hóa</a>
+          <a href="#c2-b2" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 2: Tiền tệ</a>
+          <a href="#c2-b3" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 3: Thị trường &amp; nền KTTT</a>
+          <a href="#c2-b4" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 4: Vai trò các chủ thể</a>
+        </div>
+      </div>
+
+      <div class="nav-chapter">
+        <button class="nav-chapter__toggle">
+          <span class="nav-chapter__num">3</span>
+          <span class="nav-chapter__label">Giá trị thặng dư</span>
+          <span class="nav-chapter__arrow">▶</span>
+        </button>
+        <div class="nav-chapter__lessons">
+          <a href="#c3-b1" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 1: Lý luận về giá trị thặng dư</a>
+          <a href="#c3-b2" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 2: Tích lũy tư bản</a>
+          <a href="#c3-b3" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 3: Hình thức biểu hiện của m</a>
+        </div>
+      </div>
+
+      <div class="nav-chapter">
+        <button class="nav-chapter__toggle">
+          <span class="nav-chapter__num">4</span>
+          <span class="nav-chapter__label">Cạnh tranh &amp; Độc quyền</span>
+          <span class="nav-chapter__arrow">▶</span>
+        </button>
+        <div class="nav-chapter__lessons">
+          <a href="#c4-b1" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 1: 5 đặc điểm của độc quyền</a>
+          <a href="#c4-b2" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 2: Độc quyền nhà nước</a>
+          <a href="#c4-b3" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 3: Biểu hiện mới &amp; vai trò CNTB</a>
+        </div>
+      </div>
+
+      <div class="nav-chapter">
+        <button class="nav-chapter__toggle">
+          <span class="nav-chapter__num">5</span>
+          <span class="nav-chapter__label">KTTT định hướng XHCN ở VN</span>
+          <span class="nav-chapter__arrow">▶</span>
+        </button>
+        <div class="nav-chapter__lessons">
+          <a href="#c5-b1" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 1: KTTT định hướng XHCN</a>
+          <a href="#c5-b2" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 2: Hoàn thiện thể chế</a>
+          <a href="#c5-b3" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 3: Quan hệ lợi ích kinh tế</a>
+        </div>
+      </div>
+
+      <div class="nav-chapter">
+        <button class="nav-chapter__toggle">
+          <span class="nav-chapter__num">6</span>
+          <span class="nav-chapter__label">CNH-HĐH &amp; Hội nhập KTQT</span>
+          <span class="nav-chapter__arrow">▶</span>
+        </button>
+        <div class="nav-chapter__lessons">
+          <a href="#c6-b1" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 1: Công nghiệp hóa, hiện đại hóa</a>
+          <a href="#c6-b2" class="nav-lesson"><span class="nav-lesson__check">✓</span> Bài 2: Hội nhập kinh tế quốc tế</a>
+        </div>
+      </div>
+
+    </nav>
+
+    <div class="sidebar__footer">
+      <button class="btn-theme" id="theme-toggle">
+        <span id="theme-icon">🌙</span>
+        <span id="theme-label">Tối</span>
+      </button>
+      <span style="font-size:11px;color:var(--color-text-muted);">FPT University</span>
+    </div>
+  </aside>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main class="main">
+
+    <header class="page-header">
+      <span class="page-header__badge">MLN122 · ÔN TẬP &amp; THI</span>
+      <h1 class="page-header__title">Kinh tế Chính trị Mác-Lênin</h1>
+      <p class="page-header__subtitle">Biên soạn theo giáo trình Bộ GD&amp;ĐT 2021 — Tài liệu học tập trực quan, dùng cho ôn tập &amp; thi. 6 chương, đầy đủ khái niệm, ví dụ thực tế, điểm hay nhầm và câu hỏi ôn tập.</p>
+    </header>
+
+    <!-- ===================== CHƯƠNG 1 ===================== -->
+    <section class="chapter" id="chuong-1">
+      <div class="chapter__header">
+        <span class="chapter__num">1</span>
+        <h2 class="chapter__title">ĐỐI TƯỢNG, PHƯƠNG PHÁP NGHIÊN CỨU VÀ CHỨC NĂNG CỦA KTCT MÁC-LÊNIN</h2>
+      </div>
+
+      <article class="lesson" id="c1-b1">
+        <div class="lesson__header">
+          <span class="lesson__num">1</span>
+          <h3 class="lesson__title">Sự hình thành và phát triển của KTCT Mác-Lênin</h3>
+        </div>
+        <p><em>(Đã học ở phiên trước — xem lại phần tóm tắt cuối chương bên dưới để ôn lại nhanh.)</em></p>
+        <button class="lesson__complete-btn" data-lesson="c1-b1">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c1-b2">
+        <div class="lesson__header">
+          <span class="lesson__num">2</span>
+          <h3 class="lesson__title">Đối tượng, mục đích và phương pháp nghiên cứu</h3>
+        </div>
+
+        <h4 class="section-h3">🎯 Mục tiêu học tập</h4>
+        <ul>
+          <li>Phân biệt được KTCT nghiên cứu <strong>cái gì</strong> (đối tượng) và nghiên cứu <strong>để làm gì</strong> (mục đích).</li>
+          <li>Nắm được phương pháp đặc thù: trừu tượng hóa khoa học.</li>
+        </ul>
+
+        <h4 class="section-h3">Giải thích khái niệm</h4>
+        <p><strong>Đối tượng nghiên cứu</strong> của KTCT Mác-Lênin là <strong>các quan hệ xã hội của sản xuất và trao đổi</strong> mà các quan hệ này được đặt trong sự liên hệ biện chứng với trình độ phát triển của lực lượng sản xuất và kiến trúc thượng tầng tương ứng của phương thức sản xuất nhất định.</p>
+        <p>Nói dễ hiểu: KTCT <strong>không</strong> nghiên cứu máy móc, kỹ thuật sản xuất (đó là việc của kỹ thuật học) mà nghiên cứu <strong>quan hệ giữa người với người</strong> khi họ sản xuất và trao đổi của cải — ví dụ: ai sở hữu tư liệu sản xuất, ai quản lý, của cải làm ra chia cho ai và theo tỷ lệ nào.</p>
+        <p><strong>Mục đích nghiên cứu</strong>: tìm ra các <strong>quy luật kinh tế</strong> — tức các mối liên hệ nhân quả, bản chất, tất yếu, lặp đi lặp lại của các hiện tượng kinh tế — nhằm giúp con người vận dụng các quy luật đó một cách có ý thức vào hoạt động kinh tế, thay vì hành động mù quáng.</p>
+        <p><strong>Phương pháp nghiên cứu</strong> đặc thù và quan trọng nhất là <strong>trừu tượng hóa khoa học</strong>: gạt bỏ những yếu tố ngẫu nhiên, không bản chất, để giữ lại những yếu tố điển hình, bền vững, mang tính bản chất của đối tượng nghiên cứu. Ngoài ra còn có phương pháp logic kết hợp lịch sử, phân tích – tổng hợp, quy nạp – diễn dịch, mô hình hóa, thống kê...</p>
+
+        <h4 class="section-h3">Bản chất sâu hơn</h4>
+        <p>Tại sao phải dùng trừu tượng hóa? Vì các quan hệ kinh tế trong đời sống thực rất phức tạp, đan xen vô số yếu tố ngẫu nhiên (thời tiết, tâm lý cá nhân, sự kiện chính trị nhất thời...). Nếu nghiên cứu trực tiếp hiện tượng bề mặt thì không thể tìm ra quy luật. Ví dụ kinh điển: Mác trừu tượng hóa "hàng hóa nói chung" để tìm ra quy luật giá trị, dù trong thực tế không có hai hàng hóa nào hoàn toàn giống nhau.</p>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ CNTT</div>
+            Giống như khi bạn debug một hệ thống lớn, bạn không thể theo dõi từng bit dữ liệu — bạn phải <strong>trừu tượng hóa</strong> thành các module, các luồng dữ liệu chính để tìm ra nguyên nhân gốc (root cause) của lỗi. Trừu tượng hóa khoa học trong KTCT cũng vậy: bỏ qua "nhiễu" để thấy "logic lõi".
+          </div>
+        </div>
+
+        <div class="callout callout--warning">
+          <span class="callout__icon">⚠️</span>
+          <div class="callout__body">
+            <div class="callout__title">Điểm hay nhầm</div>
+            <ul style="margin:0 0 0 16px;">
+              <li>Nhầm đối tượng nghiên cứu là "kinh tế" nói chung (bao gồm cả kỹ thuật sản xuất). Thực ra KTCT chỉ nghiên cứu <strong>quan hệ xã hội</strong>, không nghiên cứu kỹ thuật, công nghệ cụ thể.</li>
+              <li>Nhầm quy luật kinh tế giống quy luật tự nhiên hoàn toàn khách quan, không liên quan con người. Thực chất quy luật kinh tế <strong>chỉ phát huy tác dụng thông qua hoạt động của con người</strong> — khác quy luật tự nhiên ở chỗ này.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout callout--summary">
+          <span class="callout__icon">🔑</span>
+          <div class="callout__body">
+            <div class="callout__title">Tóm tắt ghi nhớ</div>
+            <ul style="margin:0 0 0 16px;">
+              <li>Đối tượng: quan hệ xã hội của sản xuất và trao đổi.</li>
+              <li>Mục đích: tìm quy luật kinh tế để vận dụng có ý thức.</li>
+              <li>Phương pháp đặc trưng nhất: trừu tượng hóa khoa học.</li>
+            </ul>
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c1-b2">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c1-b3">
+        <div class="lesson__header">
+          <span class="lesson__num">3</span>
+          <h3 class="lesson__title">Chức năng của Kinh tế chính trị</h3>
+        </div>
+
+        <h4 class="section-h3">Bốn chức năng</h4>
+        <ol>
+          <li><strong>Chức năng nhận thức</strong>: cung cấp tri thức về quy luật vận động của các quan hệ kinh tế.</li>
+          <li><strong>Chức năng thực tiễn</strong>: tri thức đó vận dụng để cải tạo thực tiễn, thúc đẩy tiến bộ xã hội.</li>
+          <li><strong>Chức năng tư tưởng</strong>: góp phần xây dựng thế giới quan khoa học cho người học, củng cố niềm tin vào con đường phát triển đã chọn.</li>
+          <li><strong>Chức năng phương pháp luận</strong>: làm nền tảng lý luận cho các môn khoa học kinh tế chuyên ngành khác (tài chính, ngân hàng, quản trị kinh doanh...).</li>
+        </ol>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ thực tế</div>
+            Khi bạn học các môn chuyên ngành kinh tế khác ở FPT (ví dụ Quản trị kinh doanh, Tài chính), các khái niệm nền tảng như "giá trị", "lợi nhuận", "thị trường" đều có gốc rễ lý luận từ KTCT — đó chính là <strong>chức năng phương pháp luận</strong>.
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c1-b3">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <div class="chapter-end">
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">🗺️ Sơ đồ tư duy Chương 1</h4>
+          <div class="mindmap">
+            <div class="mindmap__root">
+              <div class="mindmap__center">KTCT MÁC-LÊNIN</div>
+              <div class="mindmap__branches">
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Lịch sử hình thành</div>
+                  <ul class="mindmap__branch-items"><li>Trọng thương → Trọng nông → Cổ điển Anh → Mác-Ăngghen → Lênin</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Đối tượng nghiên cứu</div>
+                  <ul class="mindmap__branch-items"><li>Quan hệ xã hội của sản xuất &amp; trao đổi</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Mục đích nghiên cứu</div>
+                  <ul class="mindmap__branch-items"><li>Tìm quy luật kinh tế → vận dụng có ý thức</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Phương pháp nghiên cứu</div>
+                  <ul class="mindmap__branch-items"><li>Trừu tượng hóa khoa học (chủ đạo)</li><li>Logic-lịch sử, phân tích-tổng hợp...</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Chức năng</div>
+                  <ul class="mindmap__branch-items"><li>Nhận thức – Thực tiễn – Tư tưởng – Phương pháp luận</li></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">📋 Bảng tóm tắt khái niệm Chương 1</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Khái niệm</th><th>Định nghĩa ngắn gọn</th></tr></thead>
+              <tbody>
+                <tr><td>Đối tượng nghiên cứu KTCT</td><td>Quan hệ xã hội của sản xuất và trao đổi</td></tr>
+                <tr><td>Quy luật kinh tế</td><td>Mối liên hệ bản chất, tất yếu, lặp lại giữa các hiện tượng kinh tế</td></tr>
+                <tr><td>Trừu tượng hóa khoa học</td><td>Gạt bỏ yếu tố ngẫu nhiên, giữ lại bản chất để nghiên cứu</td></tr>
+                <tr><td>Chức năng nhận thức</td><td>Cung cấp tri thức về quy luật kinh tế</td></tr>
+                <tr><td>Chức năng thực tiễn</td><td>Vận dụng tri thức cải tạo thực tiễn</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">❓ Câu hỏi ôn tập Chương 1 (dễ → khó)</h4>
+          <div class="quiz-section">
+            <div class="quiz-filters">
+              <button class="quiz-filter-btn quiz-filter-btn--all active" data-filter="all">Tất cả</button>
+              <button class="quiz-filter-btn quiz-filter-btn--easy" data-filter="easy">Dễ</button>
+              <button class="quiz-filter-btn quiz-filter-btn--medium" data-filter="medium">Trung bình</button>
+              <button class="quiz-filter-btn quiz-filter-btn--hard" data-filter="hard">Khó</button>
+            </div>
+            <div class="quiz-item" data-difficulty="easy"><span class="quiz-tag quiz-tag--easy">Dễ</span><span>Kể tên các trường phái kinh tế chính trị theo trình tự lịch sử.</span></div>
+            <div class="quiz-item" data-difficulty="easy"><span class="quiz-tag quiz-tag--easy">Dễ</span><span>Đối tượng nghiên cứu của KTCT Mác-Lênin là gì?</span></div>
+            <div class="quiz-item" data-difficulty="medium"><span class="quiz-tag quiz-tag--medium">TB</span><span>Vì sao phương pháp trừu tượng hóa khoa học lại quan trọng nhất trong KTCT?</span></div>
+            <div class="quiz-item" data-difficulty="medium"><span class="quiz-tag quiz-tag--medium">TB</span><span>Phân biệt chức năng nhận thức và chức năng thực tiễn.</span></div>
+            <div class="quiz-item" data-difficulty="hard"><span class="quiz-tag quiz-tag--hard">Khó</span><span><strong>(Tự luận thi)</strong> Phân tích sự hình thành, phát triển của KTCT Mác-Lênin và làm rõ vì sao C. Mác được coi là người tạo ra bước ngoặt cách mạng trong lý luận kinh tế chính trị so với D. Ricardo.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHƯƠNG 2 ===================== -->
+    <section class="chapter" id="chuong-2">
+      <div class="chapter__header">
+        <span class="chapter__num">2</span>
+        <h2 class="chapter__title">HÀNG HÓA, THỊ TRƯỜNG VÀ VAI TRÒ CỦA CÁC CHỦ THỂ THAM GIA THỊ TRƯỜNG</h2>
+      </div>
+
+      <div class="callout callout--warning">
+        <span class="callout__icon">⚠️</span>
+        <div class="callout__body">
+          Đây là chương <strong>nền tảng quan trọng nhất</strong> — toàn bộ lý luận giá trị thặng dư ở Chương 3 đều xây dựng trên các khái niệm của chương này. Học chắc chương này thì Chương 3 sẽ dễ hơn rất nhiều.
+        </div>
+      </div>
+
+      <article class="lesson" id="c2-b1">
+        <div class="lesson__header">
+          <span class="lesson__num">1</span>
+          <h3 class="lesson__title">Sản xuất hàng hóa và hàng hóa</h3>
+        </div>
+
+        <h4 class="section-h3">🎯 Mục tiêu học tập</h4>
+        <ul>
+          <li>Hiểu điều kiện ra đời của sản xuất hàng hóa.</li>
+          <li>Nắm chắc hai thuộc tính của hàng hóa và tính hai mặt của lao động sản xuất hàng hóa (kiến thức thi rất hay ra).</li>
+          <li>Hiểu lượng giá trị hàng hóa và các nhân tố ảnh hưởng.</li>
+        </ul>
+
+        <h4 class="section-h4">1.1. Sản xuất hàng hóa</h4>
+        <p><strong>Sản xuất hàng hóa</strong> là kiểu tổ chức kinh tế mà sản phẩm làm ra để trao đổi, mua bán trên thị trường, chứ không phải để người sản xuất tự tiêu dùng.</p>
+        <p><strong>Hai điều kiện ra đời:</strong></p>
+        <ul>
+          <li><strong>Phân công lao động xã hội</strong>: mỗi người chỉ sản xuất một hoặc một số loại sản phẩm → tạo nhu cầu trao đổi với người khác.</li>
+          <li><strong>Sự tách biệt tương đối về mặt kinh tế</strong> giữa những người sản xuất (do chế độ sở hữu khác nhau về tư liệu sản xuất) → buộc phải trao đổi thông qua mua bán (chứ không "biếu" nhau).</li>
+        </ul>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ</div>
+            Đây chính là lý do tồn tại nền kinh tế thị trường nói chung — kể cả ngày nay, khi một công ty phần mềm chuyên viết code (phân công lao động) và sở hữu sản phẩm riêng (tách biệt kinh tế), họ phải <strong>bán</strong> phần mềm thay vì cho không.
+          </div>
+        </div>
+
+        <h4 class="section-h4">1.2. Hàng hóa và hai thuộc tính</h4>
+        <p><strong>Hàng hóa</strong> là sản phẩm của lao động, có thể thỏa mãn nhu cầu nào đó của con người thông qua trao đổi, mua bán.</p>
+        <p><strong>a) Giá trị sử dụng</strong>: là công dụng của vật phẩm, thỏa mãn nhu cầu nào đó của con người (vật chất hay tinh thần). Giá trị sử dụng chỉ thể hiện khi sử dụng/tiêu dùng.</p>
+        <p><strong>b) Giá trị</strong>: Để thấy được giá trị, phải xét trong quan hệ trao đổi (ví dụ: xA = yB). Vấn đề đặt ra: vì sao các hàng hóa có công dụng (giá trị sử dụng) hoàn toàn khác nhau (vải và gạo) lại trao đổi được với nhau theo một tỷ lệ nhất định?</p>
+        <p>→ Vì gạt bỏ giá trị sử dụng sang một bên, cả hai đều có một điểm chung: <strong>đều là sản phẩm của lao động, đều kết tinh một lượng lao động xã hội hao phí</strong>. Đó chính là <strong>giá trị</strong>.</p>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">
+            <div class="callout__title">Định nghĩa</div>
+            <strong>Giá trị là lao động xã hội của người sản xuất hàng hóa kết tinh trong hàng hóa.</strong>
+          </div>
+        </div>
+
+        <p>Giá trị trao đổi chỉ là <strong>hình thức biểu hiện bên ngoài</strong>; giá trị mới là <strong>nội dung, cơ sở bên trong</strong>.</p>
+
+        <h4 class="section-h4">1.3. Tính hai mặt của lao động sản xuất hàng hóa — PHÁT HIỆN ĐỘT PHÁ của Mác</h4>
+        <p>Vì sao hàng hóa lại có hai thuộc tính cùng lúc? Mác trả lời: vì <strong>lao động sản xuất ra hàng hóa cũng có tính hai mặt</strong>.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th></th><th>Lao động cụ thể</th><th>Lao động trừu tượng</th></tr></thead>
+            <tbody>
+              <tr><td>Là gì</td><td>Lao động có ích dưới hình thức nghề nghiệp chuyên môn cụ thể (thợ may, lập trình viên...)</td><td>Sự hao phí sức lực nói chung (cơ bắp, thần kinh, trí óc), không kể hình thức cụ thể</td></tr>
+              <tr><td>Tạo ra</td><td><strong>Giá trị sử dụng</strong></td><td><strong>Giá trị</strong></td></tr>
+              <tr><td>Phản ánh</td><td>Tính chất tư nhân (sản xuất gì, như thế nào là việc riêng)</td><td>Tính chất xã hội (là một phần của lao động xã hội)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Đây <strong>không phải hai loại lao động khác nhau</strong>, mà là <strong>hai mặt của cùng một hoạt động lao động</strong> — giống như một đồng xu có hai mặt. Khi một thợ may may áo: xét về <em>cách thức cụ thể</em> (cắt, may, dùng kim chỉ) đó là lao động cụ thể tạo ra cái áo (giá trị sử dụng); xét về <em>sự hao phí sức lực nói chung</em> đó là lao động trừu tượng tạo ra giá trị.</p>
+        <p><strong>Mâu thuẫn cố hữu</strong>: lao động tư nhân (cụ thể) >< lao động xã hội (trừu tượng) — biểu hiện khi sản phẩm làm ra không phù hợp nhu cầu xã hội hoặc hao phí cá biệt cao hơn mức xã hội chấp nhận → hàng không bán được → mầm mống khủng hoảng.</p>
+
+        <h4 class="section-h4">1.4. Lượng giá trị hàng hóa</h4>
+        <p><strong>Lượng giá trị</strong> = lượng lao động hao phí để tạo ra hàng hóa, đo bằng <strong>thời gian lao động xã hội cần thiết (TGLĐXHCT)</strong>:</p>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">
+            Thời gian đòi hỏi để sản xuất ra một giá trị sử dụng nào đó, trong điều kiện sản xuất bình thường của xã hội, với trình độ thành thạo trung bình, cường độ lao động trung bình.
+          </div>
+        </div>
+
+        <p><strong>Các nhân tố ảnh hưởng đến lượng giá trị:</strong></p>
+        <ol>
+          <li><strong>Năng suất lao động</strong> — số lượng sản phẩm tạo ra trong 1 đơn vị thời gian. Năng suất lao động <strong>tăng</strong> → lượng giá trị trong 1 đơn vị hàng hóa <strong>giảm</strong> (tỷ lệ nghịch). <em>Lưu ý phân biệt với cường độ lao động.</em></li>
+          <li><strong>Cường độ lao động</strong> — mức độ khẩn trương của lao động. Tăng cường độ lao động → tổng sản phẩm tăng, tổng giá trị tăng, <strong>nhưng giá trị của MỘT đơn vị hàng hóa KHÔNG đổi</strong> (vì bản chất là "nhân bản" lượng hao phí lao động giống nhau lên nhiều lần, không phải làm giảm hao phí cho mỗi đơn vị).</li>
+          <li><strong>Tính chất phức tạp của lao động</strong>: lao động giản đơn (không cần đào tạo chuyên sâu) vs lao động phức tạp (cần đào tạo). Trong cùng thời gian, <strong>lao động phức tạp tạo ra nhiều giá trị hơn</strong> lao động giản đơn (lao động phức tạp = lao động giản đơn được nhân bội lên).</li>
+        </ol>
+
+        <div class="callout callout--warning">
+          <span class="callout__icon">⚠️</span>
+          <div class="callout__body">
+            <div class="callout__title">Điểm hay nhầm</div>
+            <ul style="margin:0 0 0 16px;">
+              <li>Nhầm năng suất lao động và cường độ lao động cho ra cùng một kết quả. <strong>Khác nhau cốt lõi</strong>: năng suất tăng → giá trị/đơn vị giảm; cường độ tăng → giá trị/đơn vị không đổi (chỉ tổng giá trị tăng).</li>
+              <li>Nhầm "lao động cụ thể" và "lao động trừu tượng" là hai loại công việc khác nhau. Thực ra là <strong>hai mặt của cùng một lao động</strong>.</li>
+              <li>Nhầm giá trị sử dụng cao thì giá trị cũng cao. Hai thuộc tính này <strong>độc lập</strong> — ví dụ kim cương nhân tạo có giá trị sử dụng tương đương kim cương tự nhiên nhưng giá trị (do hao phí lao động) khác hẳn.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flashcard-section">
+          <div class="flashcard-section__title">✅ Câu hỏi kiểm tra</div>
+          <div class="flashcards">
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">1</span><span class="flashcard__q-text">Hai điều kiện ra đời của sản xuất hàng hóa là gì?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Phân công lao động xã hội + sự tách biệt tương đối về mặt kinh tế giữa những người sản xuất.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">2</span><span class="flashcard__q-text">Phân biệt giá trị sử dụng và giá trị của hàng hóa.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Giá trị sử dụng = công dụng (do lao động cụ thể tạo ra); Giá trị = lao động xã hội kết tinh (do lao động trừu tượng tạo ra).</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">3</span><span class="flashcard__q-text">Vì sao Mác nói lao động có "tính hai mặt"? Hai mặt đó là gì, tạo ra cái gì?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Vì hàng hóa có hai thuộc tính (GTSD &amp; giá trị) nên lao động tạo ra nó cũng có hai mặt: lao động cụ thể (tạo GTSD) và lao động trừu tượng (tạo giá trị) — hai mặt của cùng một hoạt động.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">4</span><span class="flashcard__q-text">Tăng năng suất lao động và tăng cường độ lao động khác nhau như thế nào về tác động đến lượng giá trị một đơn vị hàng hóa?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Tăng NSLĐ → giá trị/đơn vị giảm (tỷ lệ nghịch). Tăng cường độ LĐ → giá trị/đơn vị không đổi, chỉ tổng giá trị tăng.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">5</span><span class="flashcard__q-text">Lao động phức tạp tạo ra giá trị như thế nào so với lao động giản đơn?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Trong cùng thời gian, lao động phức tạp tạo ra nhiều giá trị hơn (được coi là lao động giản đơn nhân bội lên).</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flashcard-section">
+          <div class="flashcard-section__title">📝 Bài tập vận dụng</div>
+          <div class="flashcards">
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">?</span><span class="flashcard__q-text">Một xưởng sản xuất giày tăng gấp đôi tốc độ làm việc của công nhân (tăng cường độ) trong khi xưởng bên cạnh đầu tư máy móc tự động hóa (tăng năng suất). Hãy phân tích: sau một ngày, tổng giá trị hàng hóa và <strong>giá trị của một đôi giày</strong> ở mỗi xưởng thay đổi ra sao?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý giải</div>Xưởng tăng cường độ: tổng sản phẩm &amp; tổng giá trị tăng, nhưng giá trị/1 đôi giày không đổi. Xưởng tăng năng suất (tự động hóa): tổng sản phẩm tăng, nhưng giá trị/1 đôi giày giảm vì hao phí lao động xã hội cần thiết cho mỗi đôi giảm.</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c2-b1">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c2-b2">
+        <div class="lesson__header">
+          <span class="lesson__num">2</span>
+          <h3 class="lesson__title">Tiền tệ</h3>
+        </div>
+
+        <h4 class="section-h3">🎯 Mục tiêu học tập</h4>
+        <p>Hiểu nguồn gốc, bản chất, các chức năng của tiền tệ.</p>
+
+        <h4 class="section-h3">Nguồn gốc và bản chất</h4>
+        <p>Tiền tệ là kết quả của quá trình phát triển lâu dài của sản xuất, trao đổi hàng hóa và của các hình thái giá trị (từ hình thái giá trị giản đơn → mở rộng → chung → tiền tệ, khi vàng/bạc được cố định làm vật ngang giá chung).</p>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">
+            <div class="callout__title">Bản chất</div>
+            Tiền tệ là một loại hàng hóa đặc biệt, đóng vai trò vật ngang giá chung cho tất cả hàng hóa khác, là sự thể hiện chung của giá trị, đồng thời biểu hiện quan hệ sản xuất giữa những người sản xuất hàng hóa.
+          </div>
+        </div>
+
+        <h4 class="section-h3">Các chức năng của tiền tệ</h4>
+        <ol>
+          <li><strong>Thước đo giá trị</strong> — đo lường và biểu hiện giá trị của hàng hóa khác (thành giá cả).</li>
+          <li><strong>Phương tiện lưu thông</strong> — làm môi giới trong trao đổi hàng hóa (H–T–H).</li>
+          <li><strong>Phương tiện cất trữ</strong> — rút khỏi lưu thông để cất giữ, khi cần lại đưa vào lưu thông.</li>
+          <li><strong>Phương tiện thanh toán</strong> — trả nợ, nộp thuế, trả tiền mua chịu...</li>
+          <li><strong>Tiền tệ thế giới</strong> — khi trao đổi vượt biên giới quốc gia.</li>
+        </ol>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ CNTT/đời sống</div>
+            Tiền điện tử, ví điện tử (Momo, ZaloPay) hay tiền mã hóa (crypto) ngày nay đều đang thực hiện một phần các chức năng này (chủ yếu là phương tiện lưu thông, thanh toán) nhưng gây tranh cãi về chức năng "thước đo giá trị" do biến động giá quá lớn.
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c2-b2">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c2-b3">
+        <div class="lesson__header">
+          <span class="lesson__num">3</span>
+          <h3 class="lesson__title">Thị trường và nền kinh tế thị trường</h3>
+        </div>
+
+        <h4 class="section-h3">Khái niệm thị trường</h4>
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">
+            <strong>Thị trường</strong> là tổng hòa các quan hệ kinh tế trong đó nhu cầu của các chủ thể được đáp ứng thông qua việc trao đổi, mua bán với sự xác định giá cả và số lượng hàng hóa, dịch vụ tương ứng với trình độ phát triển nhất định của nền sản xuất xã hội.
+          </div>
+        </div>
+
+        <h4 class="section-h3">Vai trò của thị trường</h4>
+        <ul>
+          <li>Thực hiện giá trị hàng hóa, điều kiện, môi trường cho sản xuất phát triển.</li>
+          <li>Kích thích sự sáng tạo, gắn kết nền kinh tế thành một chỉnh thể, gắn kết kinh tế quốc gia với kinh tế thế giới.</li>
+        </ul>
+
+        <h4 class="section-h3">Các quy luật chủ yếu của nền kinh tế thị trường</h4>
+        <p><strong>a) Quy luật giá trị</strong> — quy luật kinh tế cơ bản nhất:</p>
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">Sản xuất và trao đổi hàng hóa phải dựa trên cơ sở hao phí lao động xã hội cần thiết.</div>
+        </div>
+        <ul>
+          <li>Trong <strong>sản xuất</strong>: hao phí lao động cá biệt phải phù hợp (≤) hao phí lao động xã hội cần thiết.</li>
+          <li>Trong <strong>trao đổi</strong>: phải thực hiện theo nguyên tắc ngang giá.</li>
+        </ul>
+        <p><strong>Cơ chế tác động</strong> (rất hay thi): quy luật giá trị hoạt động thông qua sự <strong>vận động của giá cả xung quanh giá trị</strong>, do quan hệ cung-cầu chi phối.</p>
+        <p><strong>Tác dụng của quy luật giá trị:</strong></p>
+        <ol>
+          <li>Điều tiết sản xuất và lưu thông hàng hóa (vốn, lao động tự chảy từ ngành lãi thấp sang ngành lãi cao).</li>
+          <li>Kích thích cải tiến kỹ thuật, tăng năng suất lao động (ai giảm được hao phí cá biệt thấp hơn xã hội thì lãi nhiều hơn).</li>
+          <li>Phân hóa người sản xuất thành giàu – nghèo (chọn lọc tự nhiên trong cạnh tranh).</li>
+        </ol>
+        <p><strong>b) Quy luật cung – cầu</strong>, <strong>c) Quy luật lưu thông tiền tệ</strong>, <strong>d) Quy luật cạnh tranh</strong> cũng được trình bày trong giáo trình, vận hành song song và bổ sung cho quy luật giá trị.</p>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ CNTT</div>
+            Hãy nghĩ tới các startup công nghệ: khi một mảng nào đó "hot" (ví dụ AI), vốn và nhân lực ồ ạt đổ vào (điều tiết sản xuất). Công ty nào tối ưu hóa code, hạ chi phí vận hành dưới mức trung bình ngành sẽ lãi nhiều hơn đối thủ (kích thích cải tiến kỹ thuật) — đúng với cơ chế quy luật giá trị.
+          </div>
+        </div>
+
+        <h4 class="section-h3">Ưu thế và khuyết tật của nền kinh tế thị trường</h4>
+        <ul>
+          <li><strong>Ưu thế</strong>: tạo động lực mạnh mẽ cho sự hình thành ý tưởng mới, phát huy tốt tiềm năng của mọi chủ thể, tạo cơ chế phân bổ nguồn lực hiệu quả, thúc đẩy liên kết kinh tế.</li>
+          <li><strong>Khuyết tật</strong>: tiềm ẩn rủi ro khủng hoảng, không tự khắc phục được xu hướng cạn kiệt tài nguyên, suy thoái môi trường, phân hóa giàu nghèo, không tự đảm bảo các vấn đề xã hội (giáo dục, y tế cơ bản...) → đây chính là lý do cần vai trò điều tiết của <strong>Nhà nước</strong>.</li>
+        </ul>
+
+        <button class="lesson__complete-btn" data-lesson="c2-b3">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c2-b4">
+        <div class="lesson__header">
+          <span class="lesson__num">4</span>
+          <h3 class="lesson__title">Vai trò của các chủ thể tham gia thị trường</h3>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Chủ thể</th><th>Vai trò chính</th></tr></thead>
+            <tbody>
+              <tr><td>Người sản xuất</td><td>Cung ứng hàng hóa, dịch vụ; sử dụng yếu tố đầu vào tạo sản phẩm đáp ứng nhu cầu xã hội; mục tiêu tối đa hóa lợi nhuận nhưng phải có trách nhiệm xã hội</td></tr>
+              <tr><td>Người tiêu dùng</td><td>Mua hàng hóa, dịch vụ thỏa mãn nhu cầu; có vai trò định hướng sản xuất thông qua nhu cầu, sở thích</td></tr>
+              <tr><td>Chủ thể trung gian (thương nhân, môi giới, ngân hàng...)</td><td>Kết nối, thông tin, giảm chi phí giao dịch, tăng cơ hội cho người mua-bán</td></tr>
+              <tr><td>Nhà nước</td><td>Tạo lập môi trường pháp lý, ổn định kinh tế vĩ mô, khắc phục khuyết tật thị trường, định hướng phát triển bền vững</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c2-b4">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <div class="chapter-end">
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">🗺️ Sơ đồ tư duy Chương 2</h4>
+          <div class="mindmap">
+            <div class="mindmap__root">
+              <div class="mindmap__center">HÀNG HÓA – THỊ TRƯỜNG</div>
+              <div class="mindmap__branches">
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Sản xuất hàng hóa</div>
+                  <ul class="mindmap__branch-items"><li>2 điều kiện: phân công LĐXH + tách biệt kinh tế</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Hàng hóa</div>
+                  <ul class="mindmap__branch-items">
+                    <li>Giá trị sử dụng ← Lao động cụ thể</li>
+                    <li>Giá trị ← Lao động trừu tượng</li>
+                    <li>Lượng giá trị: TGLĐXHCT</li>
+                    <li>Ảnh hưởng: NSLĐ (nghịch) | CĐLĐ (không đổi) | LĐ phức tạp (thuận)</li>
+                  </ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Tiền tệ</div>
+                  <ul class="mindmap__branch-items"><li>Nguồn gốc: vật ngang giá chung</li><li>5 chức năng: thước đo GT - lưu thông - cất trữ - thanh toán - tiền tệ TG</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Thị trường</div>
+                  <ul class="mindmap__branch-items"><li>Quy luật giá trị (cơ bản nhất) + cung-cầu + lưu thông tiền tệ + cạnh tranh</li><li>Ưu thế >< Khuyết tật → cần Nhà nước điều tiết</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Chủ thể</div>
+                  <ul class="mindmap__branch-items"><li>Người SX – Người TD – Trung gian – Nhà nước</li></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">📋 Bảng tóm tắt Chương 2</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Khái niệm</th><th>Định nghĩa</th></tr></thead>
+              <tbody>
+                <tr><td>Hàng hóa</td><td>Sản phẩm lao động thỏa mãn nhu cầu qua trao đổi, mua bán</td></tr>
+                <tr><td>Giá trị sử dụng</td><td>Công dụng của hàng hóa</td></tr>
+                <tr><td>Giá trị</td><td>Lao động xã hội kết tinh trong hàng hóa</td></tr>
+                <tr><td>Lao động cụ thể</td><td>Lao động có ích dưới hình thức nghề nghiệp cụ thể → tạo GTSD</td></tr>
+                <tr><td>Lao động trừu tượng</td><td>Hao phí sức lực nói chung → tạo Giá trị</td></tr>
+                <tr><td>TGLĐXHCT</td><td>Thời gian cần thiết SX trong điều kiện trung bình của xã hội</td></tr>
+                <tr><td>Tiền tệ</td><td>Hàng hóa đặc biệt làm vật ngang giá chung</td></tr>
+                <tr><td>Quy luật giá trị</td><td>SX &amp; trao đổi dựa trên hao phí LĐXH cần thiết, ngang giá</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">❓ Câu hỏi ôn tập Chương 2</h4>
+          <div class="quiz-section">
+            <div class="quiz-filters">
+              <button class="quiz-filter-btn quiz-filter-btn--all active" data-filter="all">Tất cả</button>
+              <button class="quiz-filter-btn quiz-filter-btn--easy" data-filter="easy">Dễ</button>
+              <button class="quiz-filter-btn quiz-filter-btn--medium" data-filter="medium">Trung bình</button>
+              <button class="quiz-filter-btn quiz-filter-btn--hard" data-filter="hard">Khó</button>
+            </div>
+            <div class="quiz-item" data-difficulty="easy"><span class="quiz-tag quiz-tag--easy">Dễ</span><span>Hàng hóa có những thuộc tính nào?</span></div>
+            <div class="quiz-item" data-difficulty="easy"><span class="quiz-tag quiz-tag--easy">Dễ</span><span>Tiền tệ có mấy chức năng, kể tên?</span></div>
+            <div class="quiz-item" data-difficulty="medium"><span class="quiz-tag quiz-tag--medium">TB</span><span>Phân tích mối quan hệ giữa lao động cụ thể và lao động trừu tượng.</span></div>
+            <div class="quiz-item" data-difficulty="medium"><span class="quiz-tag quiz-tag--medium">TB</span><span>Trình bày nội dung và tác động của quy luật giá trị.</span></div>
+            <div class="quiz-item" data-difficulty="hard"><span class="quiz-tag quiz-tag--hard">Khó</span><span><strong>(Tự luận thi)</strong> Phân tích hai thuộc tính của hàng hóa và mối quan hệ với tính hai mặt của lao động sản xuất hàng hóa. Vì sao đây được coi là phát hiện mang tính cách mạng của C. Mác?</span></div>
+            <div class="quiz-item" data-difficulty="hard"><span class="quiz-tag quiz-tag--hard">Khó</span><span>Phân tích các nhân tố ảnh hưởng đến lượng giá trị hàng hóa. Doanh nghiệp cần vận dụng như thế nào để nâng cao năng lực cạnh tranh?</span></div>
+          </div>
+          <div class="flashcard-section" style="margin-top:20px;">
+            <div class="flashcard-section__title">🧪 Trắc nghiệm mẫu</div>
+            <div class="flashcards">
+              <div class="flashcard">
+                <div class="flashcard__question"><span class="flashcard__q-num">?</span><span class="flashcard__q-text">Tăng cường độ lao động sẽ làm: (A) tăng giá trị 1 đơn vị hàng hóa (B) giảm giá trị 1 đơn vị hàng hóa (C) giá trị 1 đơn vị hàng hóa không đổi (D) giá trị sử dụng tăng</span><span class="flashcard__toggle-icon">▼</span></div>
+                <div class="flashcard__answer"><div class="flashcard__answer-label">Đáp án</div><strong>C</strong> — giá trị 1 đơn vị hàng hóa không đổi (chỉ tổng giá trị tăng).</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHƯƠNG 3 ===================== -->
+    <section class="chapter" id="chuong-3">
+      <div class="chapter__header">
+        <span class="chapter__num">3</span>
+        <h2 class="chapter__title">GIÁ TRỊ THẶNG DƯ TRONG NỀN KINH TẾ THỊ TRƯỜNG</h2>
+      </div>
+
+      <div class="callout callout--summary">
+        <span class="callout__icon">🔑</span>
+        <div class="callout__body">
+          Đây là <strong>"hòn đá tảng"</strong> của toàn bộ học thuyết kinh tế Mác — phần thi quan trọng nhất, đặc biệt liên quan trực tiếp đến project bạn đã làm về Alpha Corp / T-H-T'.
+        </div>
+      </div>
+
+      <article class="lesson" id="c3-b1">
+        <div class="lesson__header">
+          <span class="lesson__num">1</span>
+          <h3 class="lesson__title">Lý luận của C. Mác về giá trị thặng dư</h3>
+        </div>
+
+        <h4 class="section-h3">🎯 Mục tiêu học tập</h4>
+        <p>Hiểu nguồn gốc, bản chất giá trị thặng dư và các phương pháp sản xuất giá trị thặng dư.</p>
+
+        <h4 class="section-h4">1.1. Công thức chung của tư bản</h4>
+        <p>So sánh hai vòng vận động của tiền:</p>
+        <ul>
+          <li>Lưu thông hàng hóa giản đơn: <strong>H – T – H'</strong> (Hàng – Tiền – Hàng khác), mục đích là <strong>giá trị sử dụng</strong>.</li>
+          <li>Vận động của tư bản: <strong>T – H – T'</strong>, với T' = T + t (t &gt; 0), mục đích là <strong>giá trị lớn hơn</strong>.</li>
+        </ul>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body"><strong>t (số tiền trội ra) chính là giá trị thặng dư. Tư bản là giá trị mang lại giá trị thặng dư.</strong></div>
+        </div>
+
+        <p><em>(Bạn đã làm việc với chính công thức T–H–T' này trong bài tập Alpha Corp — đây chính là nền tảng lý luận của bài tập đó.)</em></p>
+
+        <h4 class="section-h4">1.2. Đi tìm nguồn gốc: vì sao lưu thông (mua bán thông thường) KHÔNG tạo ra giá trị tăng thêm?</h4>
+        <p>Nếu mua bán đúng giá trị: không ai lời. Nếu bán cao hơn giá trị: người bán lời nhưng người mua thiệt — nhưng vì ai cũng vừa là người mua vừa là người bán, nên <strong>xét trên toàn xã hội, lưu thông không tạo ra giá trị mới</strong>.</p>
+        <p><strong>Bí mật nằm ở chỗ: nhà tư bản tìm mua được một loại hàng hóa đặc biệt — khi sử dụng nó, nó tạo ra giá trị MỚI lớn hơn giá trị của chính nó.</strong> Đó là <strong>hàng hóa sức lao động</strong>.</p>
+
+        <h4 class="section-h4">1.3. Hàng hóa sức lao động</h4>
+        <p><strong>Sức lao động</strong> là toàn bộ năng lực thể chất và tinh thần trong một con người, được người đó vận dụng khi sản xuất ra giá trị sử dụng.</p>
+        <p><strong>Hai điều kiện để sức lao động trở thành hàng hóa:</strong></p>
+        <ol>
+          <li>Người lao động được <strong>tự do về thân thể</strong> (có quyền bán sức lao động của chính mình).</li>
+          <li>Người lao động <strong>không có đủ tư liệu sản xuất</strong> cần thiết → buộc phải bán sức lao động để sống.</li>
+        </ol>
+        <p><strong>Hai thuộc tính của hàng hóa sức lao động:</strong></p>
+        <ul>
+          <li><strong>Giá trị</strong> của hàng hóa sức lao động = giá trị của các tư liệu sinh hoạt cần thiết để <strong>nuôi sống và tái sản xuất</strong> ra sức lao động đó (ăn, ở, học nghề, nuôi con để có thế hệ lao động kế tiếp...).</li>
+          <li><strong>Giá trị sử dụng</strong> của hàng hóa sức lao động: đặc biệt ở chỗ, khi được "tiêu dùng" (tức là lao động), nó <strong>tạo ra giá trị mới lớn hơn giá trị bản thân nó</strong>. Đây chính là điểm khác biệt căn bản với mọi hàng hóa thông thường khác (ví dụ vải, sau khi dùng chỉ mất giá trị dần, không tự sinh thêm giá trị).</li>
+        </ul>
+
+        <h4 class="section-h4">1.4. Quá trình sản xuất giá trị thặng dư</h4>
+        <p>Khi nhà tư bản mua sức lao động và bắt công nhân lao động trong một ngày (ví dụ 8 tiếng), quá trình lao động chia làm hai phần:</p>
+        <ul>
+          <li><strong>Thời gian lao động tất yếu</strong>: thời gian công nhân tạo ra lượng giá trị bằng đúng giá trị sức lao động của mình (bù lại tiền lương).</li>
+          <li><strong>Thời gian lao động thặng dư</strong>: phần thời gian còn lại, công nhân tạo ra giá trị <strong>dôi ra</strong>, nhà tư bản chiếm không trả công — đó chính là <strong>giá trị thặng dư (m)</strong>.</li>
+        </ul>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body"><strong>Giá trị thặng dư là bộ phận giá trị mới dôi ra ngoài giá trị sức lao động do công nhân làm thuê tạo ra và bị nhà tư bản chiếm không.</strong></div>
+        </div>
+
+        <h4 class="section-h4">1.5. Bản chất của giá trị thặng dư</h4>
+        <p>Giá trị thặng dư phản ánh <strong>quan hệ bóc lột</strong> giữa nhà tư bản và công nhân làm thuê trong nền sản xuất tư bản chủ nghĩa — đây không phải là kết quả của "tài năng kinh doanh" thuần túy mà là kết quả của việc <strong>chiếm đoạt lao động không công</strong> của người lao động.</p>
+        <p><strong>Hai bộ phận tư bản</strong> (rất quan trọng — phân biệt rõ):</p>
+        <ul>
+          <li><strong>Tư bản bất biến (c)</strong>: bộ phận tư bản tồn tại dưới hình thái tư liệu sản xuất (máy móc, nguyên liệu, nhà xưởng) — giá trị của nó được <strong>bảo tồn và chuyển dịch nguyên vẹn</strong> vào sản phẩm mới, <strong>không tạo ra giá trị thặng dư</strong>.</li>
+          <li><strong>Tư bản khả biến (v)</strong>: bộ phận tư bản dùng mua sức lao động — trong quá trình sản xuất, nó <strong>biến đổi về lượng</strong>, tăng lên (chính là nguồn gốc tạo ra m).</li>
+        </ul>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">
+            Công thức giá trị hàng hóa: <strong>W = c + v + m</strong><br>
+            <strong>Tỷ suất giá trị thặng dư (m')</strong> = m/v × 100% — phản ánh trình độ bóc lột.<br>
+            <strong>Khối lượng giá trị thặng dư (M)</strong> = m' × V (tổng tư bản khả biến).
+          </div>
+        </div>
+
+        <h4 class="section-h4">1.6. Các phương pháp sản xuất giá trị thặng dư</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Phương pháp</th><th>Cách thực hiện</th><th>Bản chất</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Giá trị thặng dư tuyệt đối</strong></td><td>Kéo dài ngày lao động (hoặc tăng cường độ lao động) trong khi thời gian lao động tất yếu không đổi</td><td>Tăng phần thời gian thặng dư trực tiếp</td></tr>
+              <tr><td><strong>Giá trị thặng dư tương đối</strong></td><td>Rút ngắn thời gian lao động tất yếu (nhờ tăng năng suất lao động xã hội, làm giảm giá trị sức lao động) trong khi độ dài ngày lao động không đổi</td><td>Tăng phần thời gian thặng dư gián tiếp, qua tăng NSLĐ</td></tr>
+              <tr><td><strong>Giá trị thặng dư siêu ngạch</strong></td><td>Doanh nghiệp cá biệt áp dụng kỹ thuật mới làm giá trị cá biệt hàng hóa thấp hơn giá trị xã hội, nhưng vẫn bán theo giá trị xã hội</td><td>Là hình thức biến tướng của giá trị thặng dư tương đối, mang tính tạm thời với từng doanh nghiệp nhưng là động lực mạnh nhất thúc đẩy cải tiến kỹ thuật</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ CNTT</div>
+            Một công ty phần mềm trả lương cố định cho lập trình viên theo tháng. Nếu lập trình viên đó tạo ra giá trị (qua sản phẩm bán được) lớn hơn nhiều lần tiền lương nhận được, phần chênh lệch đó — sau khi trừ chi phí khác — chính là giá trị thặng dư mà công ty (nhà tư bản) thu được. Một startup áp dụng AI để code nhanh hơn đối thủ (tăng NSLĐ cá biệt) trong khi vẫn bán phần mềm theo giá thị trường chung sẽ thu được <strong>giá trị thặng dư siêu ngạch</strong> — đây chính là động lực các công ty đua nhau đổi mới công nghệ.
+          </div>
+        </div>
+
+        <div class="callout callout--warning">
+          <span class="callout__icon">⚠️</span>
+          <div class="callout__body">
+            <div class="callout__title">Điểm hay nhầm</div>
+            <ul style="margin:0 0 0 16px;">
+              <li>Nhầm tư bản bất biến và tư bản khả biến tạo ra giá trị thặng dư như nhau. <strong>Chỉ có v (sức lao động) là nguồn gốc của m</strong>; c chỉ chuyển dịch giá trị, không sinh thêm.</li>
+              <li>Nhầm giá trị thặng dư siêu ngạch là một phương pháp độc lập, tách biệt khỏi giá trị thặng dư tương đối. Thực chất nó là <strong>hình thức biến tướng</strong> của giá trị thặng dư tương đối, xét ở quy mô từng doanh nghiệp.</li>
+              <li>Nhầm "kéo dài ngày lao động" và "tăng cường độ lao động" hoàn toàn giống nhau. Cả hai đều thuộc phương pháp sản xuất giá trị thặng dư <strong>tuyệt đối</strong> vì cùng cơ chế: tăng tổng thời gian/lượng lao động hao phí mà không thay đổi thời gian lao động tất yếu.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flashcard-section">
+          <div class="flashcard-section__title">✅ Câu hỏi kiểm tra</div>
+          <div class="flashcards">
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">1</span><span class="flashcard__q-text">Phân biệt công thức H-T-H' và T-H-T'. T' khác T ở điểm nào?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>H-T-H': mục đích là giá trị sử dụng. T-H-T': mục đích là giá trị lớn hơn, T' = T + t (t là giá trị thặng dư).</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">2</span><span class="flashcard__q-text">Hai điều kiện để sức lao động trở thành hàng hóa là gì?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Tự do về thân thể + không có đủ tư liệu sản xuất.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">3</span><span class="flashcard__q-text">Vì sao hàng hóa sức lao động là "hàng hóa đặc biệt"?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Vì giá trị sử dụng của nó khi tiêu dùng (lao động) lại tạo ra giá trị mới lớn hơn giá trị bản thân nó — khác mọi hàng hóa thông thường.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">4</span><span class="flashcard__q-text">Phân biệt tư bản bất biến (c) và tư bản khả biến (v). Tại sao chỉ có v tạo ra m?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>c (tư liệu sản xuất) chỉ chuyển dịch giá trị nguyên vẹn vào sản phẩm; v (sức lao động) là nguồn duy nhất tạo ra giá trị mới vì sức lao động có giá trị sử dụng đặc biệt.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">5</span><span class="flashcard__q-text">So sánh giá trị thặng dư tuyệt đối, tương đối và siêu ngạch.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Tuyệt đối: kéo dài/tăng cường độ ngày LĐ. Tương đối: tăng NSLĐ xã hội, rút ngắn TGLĐ tất yếu. Siêu ngạch: tăng NSLĐ cá biệt, là biến tướng của tương đối ở từng DN.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flashcard-section">
+          <div class="flashcard-section__title">📝 Bài tập vận dụng</div>
+          <div class="flashcards">
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">?</span><span class="flashcard__q-text">Một xí nghiệp may có: c = 800 triệu, v = 200 triệu, m' = 100%. Hãy tính: (a) Khối lượng giá trị thặng dư M? (b) Tổng giá trị sản phẩm W? (c) Nếu doanh nghiệp đổi công nghệ làm giảm thời gian lao động tất yếu, m' sẽ thay đổi ra sao và đây là phương pháp sản xuất giá trị thặng dư nào?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý giải</div>(a) M = m' × V = 100% × 200tr = 200tr. (b) W = c + v + m = 800 + 200 + 200 = 1.200tr. (c) Giảm TGLĐ tất yếu → m' tăng → đây là phương pháp sản xuất giá trị thặng dư tương đối.</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c3-b1">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c3-b2">
+        <div class="lesson__header">
+          <span class="lesson__num">2</span>
+          <h3 class="lesson__title">Tích lũy tư bản</h3>
+        </div>
+
+        <h4 class="section-h3">Bản chất</h4>
+        <p><strong>Tích lũy tư bản</strong> là quá trình <strong>tư bản hóa giá trị thặng dư</strong> — tức biến một phần giá trị thặng dư thành tư bản phụ thêm để tiếp tục mở rộng sản xuất.</p>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">Nguồn gốc duy nhất của tư bản tích lũy là giá trị thặng dư; tư bản tích lũy chiếm tỷ lệ ngày càng lớn trong toàn bộ tư bản.</div>
+        </div>
+
+        <h4 class="section-h3">Các nhân tố ảnh hưởng đến quy mô tích lũy</h4>
+        <ol>
+          <li>Trình độ khai thác sức lao động (tăng m').</li>
+          <li>Năng suất lao động xã hội.</li>
+          <li>Sử dụng hiệu quả máy móc (chênh lệch giữa tư bản sử dụng và tư bản tiêu dùng).</li>
+          <li>Quy mô tư bản ứng trước.</li>
+          <li>Mức độ tiêu dùng/tiết kiệm của nhà tư bản.</li>
+        </ol>
+
+        <h4 class="section-h3">Một số hệ quả của tích lũy tư bản</h4>
+        <ul>
+          <li><strong>Tích tụ và tập trung tư bản</strong> tăng lên (tích tụ: tăng quy mô qua tái đầu tư m; tập trung: hợp nhất nhiều tư bản nhỏ thành tư bản lớn hơn).</li>
+          <li><strong>Cấu tạo hữu cơ của tư bản (c/v) tăng lên</strong> — do ứng dụng kỹ thuật mới.</li>
+          <li>Hệ quả xã hội: bần cùng hóa giai cấp công nhân (tương đối và đôi khi tuyệt đối), phân hóa giàu nghèo.</li>
+        </ul>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ thực tiễn</div>
+            Đây chính là cơ sở lý luận cho bài tập case Alpha Corp (bất động sản đóng băng) mà bạn từng làm: khi dòng vốn tích lũy bị ngưng trệ (chu chuyển T-H-T' bị "đóng băng"), không có giá trị thặng dư mới được tư bản hóa, quy mô tích lũy giảm, ảnh hưởng dây chuyền đến cả nền kinh tế.
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c3-b2">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c3-b3">
+        <div class="lesson__header">
+          <span class="lesson__num">3</span>
+          <h3 class="lesson__title">Các hình thức biểu hiện của giá trị thặng dư</h3>
+        </div>
+
+        <p>Trong nền kinh tế thị trường, giá trị thặng dư <strong>không xuất hiện trần trụi</strong> mà biểu hiện qua 3 hình thức cụ thể, mỗi hình thức gắn với một chủ thể khác nhau cùng chia nhau giá trị thặng dư đã tạo ra:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Hình thức</th><th>Chủ thể nhận</th><th>Bản chất</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Lợi nhuận (p)</strong></td><td>Nhà tư bản công nghiệp/thương nghiệp</td><td>Là hình thức biến tướng của m, được quan niệm là "con đẻ" của toàn bộ tư bản ứng trước (chứ không chỉ riêng v) — đây là sự "che giấu" nguồn gốc bóc lột</td></tr>
+              <tr><td><strong>Lợi tức (z)</strong></td><td>Nhà tư bản cho vay</td><td>Một phần lợi nhuận mà nhà tư bản đi vay trả cho nhà tư bản cho vay vì đã sử dụng tư bản tiền tệ của họ</td></tr>
+              <tr><td><strong>Địa tô tư bản chủ nghĩa (R)</strong></td><td>Địa chủ (chủ đất)</td><td>Phần lợi nhuận siêu ngạch ngoài lợi nhuận bình quân mà nhà tư bản kinh doanh nông nghiệp phải trả cho địa chủ vì thuê đất</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><strong>Lợi nhuận bình quân</strong>: do cạnh tranh giữa các ngành, tư bản tự do di chuyển từ ngành có tỷ suất lợi nhuận thấp sang ngành có tỷ suất lợi nhuận cao, dẫn đến hình thành <strong>tỷ suất lợi nhuận bình quân</strong> chung cho toàn xã hội — đây là cơ sở để giải thích vì sao các ngành có cấu tạo hữu cơ tư bản khác nhau vẫn có thể thu lợi nhuận xấp xỉ ngang nhau.</p>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ thực tế Việt Nam</div>
+            Khi bạn gửi tiết kiệm ngân hàng và nhận lãi suất — đó chính là hình thức hiện đại của <strong>lợi tức</strong>. Khi một công ty thuê mặt bằng kinh doanh và trả tiền thuê cao hơn ở vị trí đắc địa — có nét tương đồng với logic <strong>địa tô chênh lệch</strong> (đất tốt, vị trí tốt sinh lợi nhuận cao hơn).
+          </div>
+        </div>
+
+        <div class="callout callout--warning">
+          <span class="callout__icon">⚠️</span>
+          <div class="callout__body">
+            <div class="callout__title">Điểm hay nhầm</div>
+            Nhầm lợi nhuận = giá trị thặng dư hoàn toàn giống nhau về bản chất quan niệm. Về <strong>lượng</strong> chúng bằng nhau (p = m), nhưng về <strong>chất</strong>, lợi nhuận được nhà tư bản (và cả xã hội tư bản) quan niệm sai lệch là do toàn bộ tư bản ứng trước sinh ra, che giấu nguồn gốc bóc lột thực sự (chỉ từ v).
+          </div>
+        </div>
+
+        <div class="flashcard-section">
+          <div class="flashcard-section__title">✅ Câu hỏi kiểm tra Bài 2-3</div>
+          <div class="flashcards">
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">1</span><span class="flashcard__q-text">Tích lũy tư bản có bản chất là gì? Nguồn gốc duy nhất của nó?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Bản chất: tư bản hóa giá trị thặng dư. Nguồn gốc duy nhất: giá trị thặng dư.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">2</span><span class="flashcard__q-text">Phân biệt tích tụ và tập trung tư bản.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Tích tụ: tăng quy mô tư bản cá biệt qua tái đầu tư m. Tập trung: hợp nhất nhiều tư bản nhỏ thành tư bản lớn hơn.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">3</span><span class="flashcard__q-text">Vì sao lợi nhuận bị coi là hình thức "che giấu" bản chất giá trị thặng dư?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Vì lợi nhuận được quan niệm là do toàn bộ tư bản ứng trước (c+v) sinh ra, trong khi thực chất chỉ v mới tạo ra m.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">4</span><span class="flashcard__q-text">Phân biệt lợi tức và địa tô — ai trả, ai nhận?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Lợi tức: nhà TB đi vay trả cho nhà TB cho vay. Địa tô: nhà TB kinh doanh nông nghiệp trả cho địa chủ vì thuê đất.</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c3-b3">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <div class="chapter-end">
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">🗺️ Sơ đồ tư duy Chương 3</h4>
+          <div class="mindmap">
+            <div class="mindmap__root">
+              <div class="mindmap__center">GIÁ TRỊ THẶNG DƯ</div>
+              <div class="mindmap__branches">
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Nguồn gốc</div>
+                  <ul class="mindmap__branch-items"><li>T-H-T' >< H-T-H'</li><li>Hàng hóa sức lao động (GT &amp; GTSD đặc biệt)</li><li>W = c + v + m | m' = m/v | M = m' × V</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Bản chất</div>
+                  <ul class="mindmap__branch-items"><li>Quan hệ bóc lột LĐ làm thuê</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Phương pháp sản xuất m</div>
+                  <ul class="mindmap__branch-items"><li>Tuyệt đối (kéo dài/tăng CĐ)</li><li>Tương đối (tăng NSLĐ XH)</li><li>Siêu ngạch (tăng NSLĐ cá biệt)</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Tích lũy tư bản</div>
+                  <ul class="mindmap__branch-items"><li>Tư bản hóa m → tích tụ + tập trung → c/v tăng</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Hình thức biểu hiện</div>
+                  <ul class="mindmap__branch-items"><li>Lợi nhuận (p, nhà TB)</li><li>Lợi tức (z, người cho vay)</li><li>Địa tô (R, địa chủ)</li></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">📋 Bảng tóm tắt Chương 3</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ký hiệu</th><th>Ý nghĩa</th></tr></thead>
+              <tbody>
+                <tr><td>c</td><td>Tư bản bất biến (tư liệu sản xuất) — chỉ chuyển dịch giá trị</td></tr>
+                <tr><td>v</td><td>Tư bản khả biến (sức lao động) — nguồn gốc duy nhất của m</td></tr>
+                <tr><td>m</td><td>Giá trị thặng dư</td></tr>
+                <tr><td>m'</td><td>Tỷ suất giá trị thặng dư = m/v</td></tr>
+                <tr><td>M</td><td>Khối lượng giá trị thặng dư = m' × V</td></tr>
+                <tr><td>W</td><td>Tổng giá trị hàng hóa = c + v + m</td></tr>
+                <tr><td>p</td><td>Lợi nhuận (hình thức biểu hiện của m)</td></tr>
+                <tr><td>z</td><td>Lợi tức</td></tr>
+                <tr><td>R</td><td>Địa tô tư bản chủ nghĩa</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">❓ Câu hỏi ôn tập Chương 3</h4>
+          <div class="quiz-section">
+            <div class="quiz-filters">
+              <button class="quiz-filter-btn quiz-filter-btn--all active" data-filter="all">Tất cả</button>
+              <button class="quiz-filter-btn quiz-filter-btn--easy" data-filter="easy">Dễ</button>
+              <button class="quiz-filter-btn quiz-filter-btn--medium" data-filter="medium">Trung bình</button>
+              <button class="quiz-filter-btn quiz-filter-btn--hard" data-filter="hard">Khó</button>
+            </div>
+            <div class="quiz-item" data-difficulty="easy"><span class="quiz-tag quiz-tag--easy">Dễ</span><span>Giá trị thặng dư là gì?</span></div>
+            <div class="quiz-item" data-difficulty="easy"><span class="quiz-tag quiz-tag--easy">Dễ</span><span>Kể tên 3 hình thức biểu hiện của m.</span></div>
+            <div class="quiz-item" data-difficulty="medium"><span class="quiz-tag quiz-tag--medium">TB</span><span>Phân tích nguồn gốc giá trị thặng dư qua hàng hóa sức lao động.</span></div>
+            <div class="quiz-item" data-difficulty="medium"><span class="quiz-tag quiz-tag--medium">TB</span><span>Phân biệt 3 phương pháp sản xuất giá trị thặng dư.</span></div>
+            <div class="quiz-item" data-difficulty="hard"><span class="quiz-tag quiz-tag--hard">Khó</span><span><strong>(Tự luận thi)</strong> Phân tích bản chất giá trị thặng dư và các phương pháp sản xuất giá trị thặng dư. Liên hệ vận dụng vào hoạt động khởi nghiệp hiện nay (gợi ý: liên hệ EduNest — mô hình thu hoa hồng có phản ánh logic giá trị thặng dư không, dưới góc độ nào?).</span></div>
+            <div class="quiz-item" data-difficulty="hard"><span class="quiz-tag quiz-tag--hard">Khó</span><span>Phân tích các hình thức biểu hiện của giá trị thặng dư trong nền kinh tế thị trường hiện đại.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHƯƠNG 4 ===================== -->
+    <section class="chapter" id="chuong-4">
+      <div class="chapter__header">
+        <span class="chapter__num">4</span>
+        <h2 class="chapter__title">CẠNH TRANH VÀ ĐỘC QUYỀN TRONG NỀN KINH TẾ THỊ TRƯỜNG</h2>
+      </div>
+
+      <article class="lesson" id="c4-b1">
+        <div class="lesson__header">
+          <span class="lesson__num">1</span>
+          <h3 class="lesson__title">Quan hệ cạnh tranh – độc quyền &amp; 5 đặc điểm kinh tế của độc quyền (Lênin)</h3>
+        </div>
+
+        <h4 class="section-h3">🎯 Mục tiêu học tập</h4>
+        <p>Nắm vững <strong>5 đặc điểm kinh tế cơ bản</strong> của độc quyền do Lênin chỉ ra — đây là nội dung thi rất hay gặp dạng tự luận.</p>
+
+        <h4 class="section-h3">Vì sao độc quyền xuất hiện?</h4>
+        <p>Độc quyền sinh ra từ <strong>cạnh tranh tự do</strong> — chính cạnh tranh khốc liệt đẩy nhanh quá trình tích tụ, tập trung sản xuất, đến một mức độ nhất định tất yếu dẫn đến độc quyền (đây là biểu hiện cụ thể, sinh động của quy luật từ "lượng đổi dẫn đến chất đổi"). Độc quyền <strong>không thủ tiêu</strong> cạnh tranh mà làm cho cạnh tranh <strong>đa dạng và gay gắt hơn</strong> (cạnh tranh giữa các tổ chức độc quyền với nhau, giữa độc quyền với doanh nghiệp ngoài độc quyền, trong nội bộ tổ chức độc quyền...).</p>
+
+        <h4 class="section-h3">5 đặc điểm kinh tế cơ bản của độc quyền (chủ nghĩa tư bản độc quyền — V.I. Lênin)</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Đặc điểm</th><th>Nội dung cốt lõi</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td><strong>Tập trung sản xuất và các tổ chức độc quyền</strong></td><td>Quy mô tích tụ, tập trung tư bản lớn, hình thành các tổ chức độc quyền (cartel, syndicate, trust, consortium)</td></tr>
+              <tr><td>2</td><td><strong>Tư bản tài chính và bọn đầu sỏ tài chính</strong></td><td>Tư bản ngân hàng "xâm nhập" và hòa quyện với tư bản công nghiệp lớn → hình thành tư bản tài chính, do hệ thống tài phiệt chi phối</td></tr>
+              <tr><td>3</td><td><strong>Xuất khẩu tư bản</strong> trở thành phổ biến</td><td>Khác xuất khẩu hàng hóa (thời kỳ tự do cạnh tranh), giờ xuất khẩu trực tiếp giá trị ra nước ngoài để tìm nơi đầu tư có lợi nhuận cao hơn</td></tr>
+              <tr><td>4</td><td><strong>Phân chia thị trường thế giới</strong> giữa các liên minh độc quyền</td><td>Hình thành các liên minh độc quyền quốc tế, cạnh tranh-thỏa hiệp phân chia thị trường</td></tr>
+              <tr><td>5</td><td><strong>Phân chia lãnh thổ</strong> ảnh hưởng giữa các cường quốc đế quốc</td><td>Tranh giành thuộc địa, khu vực ảnh hưởng — Lênin chỉ rõ đây là một nguyên nhân dẫn tới chiến tranh thế giới</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">Lênin: <em>"Bọn tư sản chia nhau thế giới, không phải do tính độc ác đặc biệt của chúng, mà do sự tập trung đã tới mức độ buộc chúng phải đi vào con đường ấy để kiếm lời."</em></div>
+        </div>
+
+        <div class="callout callout--warning">
+          <span class="callout__icon">⚠️</span>
+          <div class="callout__body">
+            <div class="callout__title">Lưu ý quan trọng</div>
+            5 đặc điểm này có <strong>quan hệ chặt chẽ với nhau</strong>, cùng phản ánh bản chất thống trị của tư bản độc quyền — không học rời rạc từng đặc điểm mà cần thấy được logic: tích tụ tư bản (1) → kết hợp ngân hàng-công nghiệp (2) → dư thừa tư bản phải xuất khẩu (3) → cần thị trường tiêu thụ/đầu tư ổn định nên phải phân chia (4) → và bảo vệ bằng quân sự/chính trị (5).
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c4-b1">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c4-b2">
+        <div class="lesson__header">
+          <span class="lesson__num">2</span>
+          <h3 class="lesson__title">Độc quyền nhà nước trong chủ nghĩa tư bản</h3>
+        </div>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body"><strong>Độc quyền nhà nước</strong> là sự kết hợp sức mạnh của các tổ chức độc quyền tư nhân với sức mạnh của Nhà nước tư sản thành một cơ chế thống nhất, nhằm phục vụ lợi ích của các tổ chức độc quyền và cứu nguy cho chủ nghĩa tư bản.</div>
+        </div>
+
+        <h4 class="section-h3">Biểu hiện</h4>
+        <ul>
+          <li>Sự kết hợp về nhân sự giữa tổ chức độc quyền và nhà nước.</li>
+          <li>Sự hình thành, phát triển sở hữu nhà nước và doanh nghiệp nhà nước.</li>
+          <li>Sự điều tiết kinh tế của nhà nước tư sản (chính sách tài khóa, tiền tệ...).</li>
+        </ul>
+
+        <button class="lesson__complete-btn" data-lesson="c4-b2">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c4-b3">
+        <div class="lesson__header">
+          <span class="lesson__num">3</span>
+          <h3 class="lesson__title">Biểu hiện mới của độc quyền &amp; vai trò lịch sử của CNTB</h3>
+        </div>
+
+        <h4 class="section-h3">Biểu hiện mới</h4>
+        <ul>
+          <li>Tập trung sản xuất hình thành các tổ hợp công ty xuyên quốc gia (TNCs) đan kết với nhau.</li>
+          <li>Xuất khẩu tư bản dưới hình thức đầu tư trực tiếp nước ngoài (FDI) song hành với phát triển kinh tế của các nước nhận đầu tư.</li>
+          <li>Sự phân chia thế giới giữa các liên minh kinh tế khu vực và quốc tế ngày càng phức tạp (WTO, EU, các FTA...).</li>
+        </ul>
+
+        <h4 class="section-h3">Vai trò lịch sử của chủ nghĩa tư bản</h4>
+        <ul>
+          <li><strong>Tích cực</strong>: thúc đẩy lực lượng sản xuất phát triển nhanh chóng, chuyển nền sản xuất nhỏ thành sản xuất lớn hiện đại, thực hiện xã hội hóa sản xuất.</li>
+          <li><strong>Giới hạn lịch sử</strong>: mâu thuẫn cơ bản — giữa tính chất xã hội hóa ngày càng cao của lực lượng sản xuất với chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất — không bao giờ giải quyết được triệt để trong lòng CNTB.</li>
+        </ul>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ CNTT hiện đại</div>
+            Các tập đoàn công nghệ lớn (Big Tech) ngày nay là ví dụ sống động của độc quyền hiện đại: tích tụ vốn khổng lồ, sáp nhập-mua lại liên tục (M&amp;A — tương ứng đặc điểm 1), đầu tư tài chính chéo vào hàng loạt startup khắp thế giới (tương ứng đặc điểm 3), và cạnh tranh chiếm lĩnh thị trường dữ liệu/AI toàn cầu (tương ứng đặc điểm 4).
+          </div>
+        </div>
+
+        <div class="flashcard-section">
+          <div class="flashcard-section__title">✅ Câu hỏi kiểm tra Chương 4</div>
+          <div class="flashcards">
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">1</span><span class="flashcard__q-text">(Dễ) Độc quyền nảy sinh từ đâu?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Từ cạnh tranh tự do — tích tụ, tập trung sản xuất đến một mức độ nhất định tất yếu dẫn đến độc quyền.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">2</span><span class="flashcard__q-text">(TB) Trình bày 5 đặc điểm kinh tế cơ bản của độc quyền theo Lênin.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>1.Tập trung SX &amp; tổ chức ĐQ 2.Tư bản tài chính &amp; tài phiệt 3.Xuất khẩu tư bản 4.Phân chia thị trường TG 5.Phân chia lãnh thổ.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">3</span><span class="flashcard__q-text">(TB) Độc quyền nhà nước là gì? Biểu hiện của nó?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Kết hợp sức mạnh ĐQ tư nhân với quyền lực Nhà nước. Biểu hiện: kết hợp nhân sự, sở hữu nhà nước/DNNN, điều tiết kinh tế của nhà nước.</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c4-b3">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <div class="chapter-end">
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">🗺️ Sơ đồ tư duy Chương 4</h4>
+          <div class="mindmap">
+            <div class="mindmap__root">
+              <div class="mindmap__center">CẠNH TRANH &amp; ĐỘC QUYỀN</div>
+              <div class="mindmap__branches">
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Quan hệ Cạnh tranh – Độc quyền</div>
+                  <ul class="mindmap__branch-items"><li>Cạnh tranh tự do → tích tụ, tập trung → Độc quyền</li><li>ĐQ KHÔNG thủ tiêu cạnh tranh, làm nó đa dạng &amp; gay gắt hơn</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">5 đặc điểm độc quyền (Lênin)</div>
+                  <ul class="mindmap__branch-items"><li>1.Tập trung SX &amp; tổ chức ĐQ</li><li>2.Tư bản tài chính &amp; tài phiệt</li><li>3.Xuất khẩu tư bản</li><li>4.Phân chia thị trường TG</li><li>5.Phân chia lãnh thổ</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Độc quyền nhà nước</div>
+                  <ul class="mindmap__branch-items"><li>Kết hợp ĐQ tư nhân + sức mạnh Nhà nước</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Biểu hiện mới</div>
+                  <ul class="mindmap__branch-items"><li>TNCs, FDI, liên minh kinh tế khu vực</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Vai trò lịch sử CNTB</div>
+                  <ul class="mindmap__branch-items"><li>Tích cực (PT LLSX) >< Giới hạn (mâu thuẫn XHH SX >< sở hữu tư nhân)</li></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">📋 Bảng tóm tắt Chương 4</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Khái niệm</th><th>Định nghĩa ngắn</th></tr></thead>
+              <tbody>
+                <tr><td>Độc quyền</td><td>Sự liên minh giữa các DN lớn nắm phần lớn việc SX, tiêu thụ để thu lợi nhuận độc quyền cao</td></tr>
+                <tr><td>Tư bản tài chính</td><td>Sự hòa quyện giữa tư bản ngân hàng lớn và tư bản công nghiệp lớn</td></tr>
+                <tr><td>Xuất khẩu tư bản</td><td>Đầu tư giá trị ra nước ngoài để thu lợi nhuận, lợi tức</td></tr>
+                <tr><td>Độc quyền nhà nước</td><td>Kết hợp sức mạnh ĐQ tư nhân với quyền lực Nhà nước tư sản</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">❓ Câu hỏi ôn tập Chương 4</h4>
+          <div class="quiz-section">
+            <div class="quiz-filters">
+              <button class="quiz-filter-btn quiz-filter-btn--all active" data-filter="all">Tất cả</button>
+              <button class="quiz-filter-btn quiz-filter-btn--easy" data-filter="easy">Dễ</button>
+              <button class="quiz-filter-btn quiz-filter-btn--medium" data-filter="medium">Trung bình</button>
+              <button class="quiz-filter-btn quiz-filter-btn--hard" data-filter="hard">Khó</button>
+            </div>
+            <div class="quiz-item" data-difficulty="easy"><span class="quiz-tag quiz-tag--easy">Dễ</span><span>Độc quyền nảy sinh từ đâu?</span></div>
+            <div class="quiz-item" data-difficulty="medium"><span class="quiz-tag quiz-tag--medium">TB</span><span>Trình bày 5 đặc điểm kinh tế cơ bản của độc quyền theo Lênin.</span></div>
+            <div class="quiz-item" data-difficulty="medium"><span class="quiz-tag quiz-tag--medium">TB</span><span>Độc quyền nhà nước là gì? Biểu hiện của nó?</span></div>
+            <div class="quiz-item" data-difficulty="hard"><span class="quiz-tag quiz-tag--hard">Khó</span><span><strong>(Tự luận thi)</strong> Phân tích nguyên nhân hình thành và 5 đặc điểm kinh tế cơ bản của độc quyền trong chủ nghĩa tư bản. Liên hệ với biểu hiện của các tập đoàn độc quyền hiện nay.</span></div>
+            <div class="quiz-item" data-difficulty="hard"><span class="quiz-tag quiz-tag--hard">Khó</span><span>Vì sao nói chủ nghĩa tư bản vừa có vai trò lịch sử tích cực vừa có giới hạn lịch sử?</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHƯƠNG 5 ===================== -->
+    <section class="chapter" id="chuong-5">
+      <div class="chapter__header">
+        <span class="chapter__num">5</span>
+        <h2 class="chapter__title">KINH TẾ THỊ TRƯỜNG ĐỊNH HƯỚNG XÃ HỘI CHỦ NGHĨA VÀ CÁC QUAN HỆ LỢI ÍCH KINH TẾ Ở VIỆT NAM</h2>
+      </div>
+
+      <article class="lesson" id="c5-b1">
+        <div class="lesson__header">
+          <span class="lesson__num">1</span>
+          <h3 class="lesson__title">Kinh tế thị trường định hướng XHCN ở Việt Nam</h3>
+        </div>
+
+        <h4 class="section-h3">Khái niệm</h4>
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">Kinh tế thị trường định hướng xã hội chủ nghĩa là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời góp phần hướng tới từng bước xác lập một xã hội mà ở đó dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo.</div>
+        </div>
+
+        <h4 class="section-h3">Tính tất yếu khách quan</h4>
+        <ul>
+          <li>Phát triển KTTT là <strong>quy luật tất yếu</strong> của quá trình phát triển nền kinh tế hàng hóa.</li>
+          <li>Do tính ưu việt của KTTT trong thúc đẩy phát triển.</li>
+          <li>Phù hợp với nguyện vọng của nhân dân: dân giàu, nước mạnh, dân chủ, công bằng, văn minh.</li>
+        </ul>
+
+        <h4 class="section-h3">Năm đặc trưng của KTTT định hướng XHCN ở Việt Nam (nội dung trọng tâm — rất hay thi)</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Đặc trưng</th><th>Nội dung</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td><strong>Về mục tiêu</strong></td><td>Phát triển LLSX, xây dựng cơ sở vật chất - kỹ thuật của CNXH; thực hiện "dân giàu, nước mạnh, dân chủ, công bằng, văn minh"</td></tr>
+              <tr><td>2</td><td><strong>Về quan hệ sở hữu và thành phần kinh tế</strong></td><td>Đa dạng hình thức sở hữu, nhiều thành phần kinh tế, trong đó <strong>kinh tế nhà nước giữ vai trò chủ đạo</strong>, kinh tế tư nhân là một động lực quan trọng</td></tr>
+              <tr><td>3</td><td><strong>Về quan hệ quản lý nền kinh tế</strong></td><td>Nhà nước quản lý, điều tiết nền kinh tế thị trường <strong>do Đảng Cộng sản Việt Nam lãnh đạo</strong>, đảm bảo định hướng XHCN</td></tr>
+              <tr><td>4</td><td><strong>Về quan hệ phân phối</strong></td><td>Thực hiện nhiều hình thức phân phối, trong đó phân phối theo lao động và hiệu quả kinh tế là chủ yếu</td></tr>
+              <tr><td>5</td><td><strong>Về quan hệ giữa tăng trưởng kinh tế với công bằng xã hội</strong></td><td>Gắn tăng trưởng kinh tế với thực hiện tiến bộ, công bằng xã hội <strong>ngay trong từng bước, từng chính sách</strong> phát triển — không "hy sinh" công bằng xã hội để đổi lấy tăng trưởng đơn thuần</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 class="section-h3">Điểm khác biệt cốt lõi so với KTTT tư bản chủ nghĩa</h4>
+        <p>Không phải ở chỗ có hay không có thị trường (cả hai đều vận hành theo quy luật thị trường), mà ở <strong>mục tiêu</strong> (vì con người, vì XHCN chứ không chỉ vì lợi nhuận tư bản tối đa) và <strong>vai trò lãnh đạo của Đảng + định hướng XHCN trong quản lý, phân phối</strong>.</p>
+
+        <button class="lesson__complete-btn" data-lesson="c5-b1">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c5-b2">
+        <div class="lesson__header">
+          <span class="lesson__num">2</span>
+          <h3 class="lesson__title">Hoàn thiện thể chế kinh tế thị trường định hướng XHCN</h3>
+        </div>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body"><strong>Thể chế kinh tế</strong> là hệ thống quy tắc, luật pháp, bộ máy quản lý và cơ chế vận hành nhằm điều chỉnh các hoạt động, các quan hệ kinh tế.</div>
+        </div>
+
+        <h4 class="section-h3">Sự cần thiết hoàn thiện</h4>
+        <p>Do thể chế kinh tế thị trường định hướng XHCN ở Việt Nam còn chưa đồng bộ, đầy đủ; hệ thống thể chế chưa thực sự đáp ứng yêu cầu phát triển nền KTTT hiện đại, hội nhập.</p>
+
+        <h4 class="section-h3">Nội dung hoàn thiện</h4>
+        <p>Hoàn thiện thể chế sở hữu, phát triển các thành phần kinh tế; hoàn thiện thể chế phát triển đồng bộ các yếu tố thị trường, các loại thị trường; hoàn thiện thể chế gắn kết tăng trưởng kinh tế với bảo đảm tiến bộ, công bằng xã hội...</p>
+
+        <button class="lesson__complete-btn" data-lesson="c5-b2">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c5-b3">
+        <div class="lesson__header">
+          <span class="lesson__num">3</span>
+          <h3 class="lesson__title">Các quan hệ lợi ích kinh tế ở Việt Nam</h3>
+        </div>
+
+        <h4 class="section-h3">Khái niệm</h4>
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body">
+            <strong>Lợi ích kinh tế</strong> là lợi ích vật chất, biểu hiện mức độ thỏa mãn nhu cầu vật chất của con người do những quan hệ kinh tế nhất định mang lại.<br><br>
+            <strong>Quan hệ lợi ích kinh tế</strong> là sự thiết lập những tương tác giữa con người với con người, giữa các cộng đồng người, giữa các tổ chức kinh tế... nhằm mục tiêu xác lập các lợi ích kinh tế trong mối liên hệ với trình độ phát triển của LLSX và kiến trúc thượng tầng tương ứng.
+          </div>
+        </div>
+
+        <h4 class="section-h3">Vai trò Nhà nước trong bảo đảm hài hòa các quan hệ lợi ích</h4>
+        <ol>
+          <li>Bảo vệ lợi ích hợp pháp, tạo môi trường thuận lợi cho hoạt động tìm kiếm lợi ích.</li>
+          <li>Điều hòa lợi ích giữa cá nhân - doanh nghiệp - xã hội.</li>
+          <li>Kiểm soát, ngăn ngừa các quan hệ lợi ích có ảnh hưởng tiêu cực đến sự phát triển xã hội.</li>
+          <li>Giải quyết những mâu thuẫn trong quan hệ lợi ích kinh tế.</li>
+        </ol>
+
+        <div class="callout callout--tip">
+          <span class="callout__icon">💡</span>
+          <div class="callout__body">
+            <div class="callout__title">Liên hệ thực tế</div>
+            Đây chính là khung lý luận để bạn phân tích các quan hệ lợi ích trong case study tập đoàn bất động sản (Alpha Corp): lợi ích của nhà đầu tư, người mua nhà, ngân hàng cho vay, người lao động trong dự án và Nhà nước (qua thuế, quy hoạch) — khi một mắt xích "đóng băng" thì hài hòa lợi ích bị phá vỡ, đòi hỏi vai trò điều tiết của Nhà nước.
+          </div>
+        </div>
+
+        <div class="flashcard-section">
+          <div class="flashcard-section__title">✅ Câu hỏi ôn tập Chương 5</div>
+          <div class="flashcards">
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">1</span><span class="flashcard__q-text">(Dễ) Nêu khái niệm KTTT định hướng XHCN ở Việt Nam.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Nền KT vận hành theo quy luật thị trường, hướng tới XHCN, có sự lãnh đạo của Đảng và điều tiết của Nhà nước.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">2</span><span class="flashcard__q-text">(TB) Trình bày 5 đặc trưng của KTTT định hướng XHCN ở Việt Nam.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Mục tiêu – Sở hữu &amp; thành phần KT – Quản lý (Đảng lãnh đạo) – Phân phối – Tăng trưởng gắn công bằng XH.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">3</span><span class="flashcard__q-text">(Khó - tự luận thi) Phân tích tính tất yếu khách quan của phát triển KTTT định hướng XHCN ở Việt Nam và những đặc trưng cơ bản của nó.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Cấu trúc bài làm: (1) Khái niệm → (2) Tính tất yếu (quy luật PT KT hàng hóa, tính ưu việt, nguyện vọng nhân dân) → (3) 5 đặc trưng → (4) Liên hệ thực tiễn.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">4</span><span class="flashcard__q-text">(Khó) Phân tích vai trò của Nhà nước trong bảo đảm hài hòa các quan hệ lợi ích kinh tế. Liên hệ thực tiễn (ví dụ một ngành/lĩnh vực cụ thể).</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>4 vai trò: bảo vệ lợi ích hợp pháp, điều hòa lợi ích, kiểm soát/ngăn ngừa tiêu cực, giải quyết mâu thuẫn. Liên hệ: case bất động sản đóng băng (Alpha Corp).</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c5-b3">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <div class="chapter-end">
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">🗺️ Sơ đồ tư duy Chương 5</h4>
+          <div class="mindmap">
+            <div class="mindmap__root">
+              <div class="mindmap__center">KTTT ĐỊNH HƯỚNG XHCN Ở VIỆT NAM</div>
+              <div class="mindmap__branches">
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Khái niệm &amp; tính tất yếu</div>
+                  <ul class="mindmap__branch-items"><li>Vận hành theo quy luật thị trường + định hướng XHCN</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">5 đặc trưng</div>
+                  <ul class="mindmap__branch-items"><li>1.Mục tiêu (dân giàu nước mạnh...)</li><li>2.Sở hữu &amp; thành phần KT (KTNN chủ đạo)</li><li>3.Quản lý (Đảng lãnh đạo, NN điều tiết)</li><li>4.Phân phối (theo LĐ &amp; hiệu quả là chủ yếu)</li><li>5.Tăng trưởng gắn công bằng XH</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Hoàn thiện thể chế</div>
+                  <ul class="mindmap__branch-items"><li>Thể chế sở hữu, thị trường, gắn kết tăng trưởng-công bằng</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Quan hệ lợi ích kinh tế</div>
+                  <ul class="mindmap__branch-items"><li>Lợi ích KT → Quan hệ lợi ích → Vai trò điều tiết của Nhà nước</li></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">📋 Bảng tóm tắt Chương 5</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Khái niệm</th><th>Định nghĩa</th></tr></thead>
+              <tbody>
+                <tr><td>KTTT định hướng XHCN</td><td>Nền KT vận hành theo quy luật thị trường, hướng tới XHCN, có sự lãnh đạo của Đảng và điều tiết của Nhà nước</td></tr>
+                <tr><td>Thể chế kinh tế</td><td>Hệ thống quy tắc, luật pháp, bộ máy quản lý điều chỉnh hoạt động kinh tế</td></tr>
+                <tr><td>Lợi ích kinh tế</td><td>Lợi ích vật chất do quan hệ kinh tế mang lại</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHƯƠNG 6 ===================== -->
+    <section class="chapter" id="chuong-6">
+      <div class="chapter__header">
+        <span class="chapter__num">6</span>
+        <h2 class="chapter__title">CÔNG NGHIỆP HÓA, HIỆN ĐẠI HÓA VÀ HỘI NHẬP KINH TẾ QUỐC TẾ CỦA VIỆT NAM</h2>
+      </div>
+
+      <article class="lesson" id="c6-b1">
+        <div class="lesson__header">
+          <span class="lesson__num">1</span>
+          <h3 class="lesson__title">Công nghiệp hóa, hiện đại hóa ở Việt Nam</h3>
+        </div>
+
+        <h4 class="section-h3">Khái quát về cách mạng công nghiệp</h4>
+        <p>4 cuộc cách mạng công nghiệp (CMCN):</p>
+        <ul>
+          <li><strong>CMCN lần 1</strong> (cuối TK XVIII): cơ khí hóa, sử dụng năng lượng nước, hơi nước.</li>
+          <li><strong>CMCN lần 2</strong> (cuối TK XIX – đầu XX): động cơ điện, sản xuất hàng loạt (dây chuyền).</li>
+          <li><strong>CMCN lần 3</strong> (đầu thập niên 1960): tự động hóa, công nghệ thông tin, internet.</li>
+          <li><strong>CMCN lần 4</strong> (hiện nay): kết hợp công nghệ trong các lĩnh vực vật lý, số hóa và sinh học (AI, IoT, dữ liệu lớn, robot, công nghệ sinh học...).</li>
+        </ul>
+
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body"><strong>Công nghiệp hóa, hiện đại hóa</strong> là quá trình chuyển đổi căn bản, toàn diện các hoạt động sản xuất, kinh doanh, dịch vụ và quản lý kinh tế - xã hội từ sử dụng lao động thủ công là chính sang sử dụng một cách phổ biến sức lao động cùng với công nghệ, phương tiện, phương pháp tiên tiến, hiện đại dựa trên sự phát triển của công nghiệp và tiến bộ khoa học - công nghệ, tạo ra năng suất lao động xã hội cao.</div>
+        </div>
+
+        <h4 class="section-h3">Tính tất yếu của CNH-HĐH ở Việt Nam</h4>
+        <ol>
+          <li>Là quy luật phổ biến của sự phát triển LLSX mà mọi quốc gia đều phải trải qua.</li>
+          <li>Việt Nam là nước có nền kinh tế kém phát triển quá độ lên CNXH → CNH-HĐH là yêu cầu cấp bách để xây dựng cơ sở vật chất - kỹ thuật cho CNXH.</li>
+        </ol>
+
+        <h4 class="section-h3">Nội dung CNH-HĐH ở Việt Nam</h4>
+        <ul>
+          <li><strong>Một là</strong>, tạo lập những điều kiện để có thể thực hiện chuyển đổi từ nền sản xuất - xã hội lạc hậu sang nền sản xuất - xã hội tiến bộ (về vốn, KH-CN, con người, thể chế, hội nhập...).</li>
+          <li><strong>Hai là</strong>, thực hiện các nhiệm vụ để chuyển đổi nền sản xuất - xã hội lạc hậu sang nền sản xuất - xã hội hiện đại, bao gồm: đẩy mạnh ứng dụng thành tựu khoa học, công nghệ mới; chuyển đổi cơ cấu kinh tế theo hướng hiện đại, hợp lý, hiệu quả; từng bước hoàn thiện quan hệ sản xuất phù hợp với trình độ phát triển của LLSX.</li>
+        </ul>
+
+        <h4 class="section-h3">CNH-HĐH thích ứng với CMCN lần thứ tư</h4>
+        <p>Việt Nam cần tận dụng lợi thế của "nước đi sau" (rút kinh nghiệm, tiếp thu công nghệ sẵn có) đồng thời chủ động nắm bắt cơ hội của CMCN 4.0 (chuyển đổi số, kinh tế số) để <strong>rút ngắn</strong> khoảng cách phát triển với các nước đi trước, tránh tụt hậu.</p>
+
+        <button class="lesson__complete-btn" data-lesson="c6-b1">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <article class="lesson" id="c6-b2">
+        <div class="lesson__header">
+          <span class="lesson__num">2</span>
+          <h3 class="lesson__title">Hội nhập kinh tế quốc tế của Việt Nam</h3>
+        </div>
+
+        <h4 class="section-h3">Khái niệm</h4>
+        <div class="callout callout--definition">
+          <span class="callout__icon">📖</span>
+          <div class="callout__body"><strong>Hội nhập kinh tế quốc tế</strong> là quá trình một quốc gia thực hiện gắn kết nền kinh tế của mình với nền kinh tế thế giới dựa trên sự chia sẻ lợi ích, đồng thời tuân thủ các chuẩn mực quốc tế chung.</div>
+        </div>
+
+        <h4 class="section-h3">Tính tất yếu</h4>
+        <p>Là đòi hỏi khách quan của xu thế toàn cầu hóa; các quốc gia không thể đứng ngoài hoặc "đóng cửa" với thế giới mà vẫn phát triển được.</p>
+
+        <h4 class="section-h3">Tác động của hội nhập kinh tế quốc tế</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Tích cực</th><th>Tiêu cực</th></tr></thead>
+            <tbody>
+              <tr><td>Mở rộng thị trường, thu hút vốn, công nghệ, tạo thêm việc làm, nâng cao năng lực cạnh tranh quốc gia</td><td>Gia tăng sự cạnh tranh gay gắt khiến nhiều DN, ngành kinh tế gặp khó khăn; gia tăng phụ thuộc vào bên ngoài; nguy cơ phân hóa giàu nghèo, lợi ích nhóm; rủi ro mất ổn định kinh tế vĩ mô</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 class="section-h3">Mối quan hệ giữa độc lập, tự chủ và hội nhập quốc tế</h4>
+        <ul>
+          <li>Giữ vững độc lập, tự chủ phải đi đôi với chủ động, tích cực hội nhập quốc tế.</li>
+          <li>Không giữ được độc lập, tự chủ → hội nhập có thể chuyển hóa thành "hòa tan".</li>
+          <li>Hội nhập hiệu quả lại tạo thêm nguồn lực, điều kiện củng cố độc lập, tự chủ.</li>
+          <li>Không thể tuyệt đối hóa hay cứng nhắc hóa độc lập, tự chủ (sẽ cản trở hội nhập, bỏ lỡ thời cơ).</li>
+        </ul>
+
+        <h4 class="section-h3">Phương hướng nâng cao hiệu quả hội nhập kinh tế quốc tế</h4>
+        <ul>
+          <li>Nhận thức sâu sắc về thời cơ và thách thức.</li>
+          <li>Xây dựng chiến lược, lộ trình hội nhập phù hợp.</li>
+          <li>Tích cực, chủ động tham gia vào các liên kết kinh tế quốc tế.</li>
+          <li>Hoàn thiện thể chế kinh tế và pháp luật.</li>
+          <li>Nâng cao năng lực cạnh tranh quốc tế của nền kinh tế.</li>
+        </ul>
+
+        <div class="flashcard-section">
+          <div class="flashcard-section__title">✅ Câu hỏi ôn tập Chương 6</div>
+          <div class="flashcards">
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">1</span><span class="flashcard__q-text">(Dễ) Kể tên 4 cuộc cách mạng công nghiệp.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>CMCN 1 (cơ khí hóa) – CMCN 2 (điện, dây chuyền) – CMCN 3 (tự động hóa, CNTT) – CMCN 4 (AI, IoT, số hóa).</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">2</span><span class="flashcard__q-text">(TB) Trình bày nội dung cơ bản của CNH-HĐH ở Việt Nam.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Tạo lập điều kiện chuyển đổi (vốn, KH-CN, con người, thể chế) + thực hiện nhiệm vụ chuyển đổi (ứng dụng KH-CN, chuyển đổi cơ cấu KT, hoàn thiện QHSX).</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">3</span><span class="flashcard__q-text">(Khó - tự luận thi) Phân tích tính tất yếu khách quan của CNH-HĐH ở Việt Nam và những quan điểm, giải pháp thực hiện trong bối cảnh CMCN lần thứ tư.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Cấu trúc: (1) Khái niệm CNH-HĐH → (2) Tính tất yếu (quy luật PT LLSX + yêu cầu xây dựng CSVC-KT CNXH) → (3) Thích ứng CMCN4.0 (lợi thế nước đi sau, rút ngắn khoảng cách) → (4) Liên hệ thực tiễn VN.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">4</span><span class="flashcard__q-text">(Khó) Phân tích tính tất yếu và tác động (tích cực, tiêu cực) của hội nhập kinh tế quốc tế đối với Việt Nam. Việt Nam cần thích ứng như thế nào?</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Tính tất yếu: xu thế toàn cầu hóa. Tác động 2 chiều (bảng tích cực/tiêu cực). Thích ứng: 5 phương hướng nâng cao hiệu quả hội nhập.</div>
+            </div>
+            <div class="flashcard">
+              <div class="flashcard__question"><span class="flashcard__q-num">5</span><span class="flashcard__q-text">(Khó) Phân tích mối quan hệ biện chứng giữa giữ vững độc lập, tự chủ và chủ động hội nhập kinh tế quốc tế.</span><span class="flashcard__toggle-icon">▼</span></div>
+              <div class="flashcard__answer"><div class="flashcard__answer-label">Gợi ý</div>Hai mặt không tách rời: độc lập tự chủ là nền tảng để hội nhập không "hòa tan"; hội nhập hiệu quả lại củng cố thêm độc lập tự chủ. Không tuyệt đối hóa một trong hai mặt.</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="lesson__complete-btn" data-lesson="c6-b2">
+          <span>✓</span><span class="btn-complete-text">Đánh dấu đã học xong</span>
+        </button>
+      </article>
+
+      <div class="chapter-end">
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">🗺️ Sơ đồ tư duy Chương 6</h4>
+          <div class="mindmap">
+            <div class="mindmap__root">
+              <div class="mindmap__center">CNH-HĐH &amp; HỘI NHẬP KINH TẾ QUỐC TẾ</div>
+              <div class="mindmap__branches">
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Cách mạng công nghiệp</div>
+                  <ul class="mindmap__branch-items"><li>CMCN 1 (cơ khí) → 2 (điện, dây chuyền) → 3 (tự động hóa, CNTT) → 4 (AI, IoT, số hóa)</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">CNH-HĐH ở Việt Nam</div>
+                  <ul class="mindmap__branch-items"><li>Tính tất yếu: quy luật PT LLSX + yêu cầu CSVC-KT CNXH</li><li>Nội dung: tạo điều kiện + thực hiện nhiệm vụ chuyển đổi</li><li>Thích ứng CMCN4.0: lợi thế nước đi sau, rút ngắn khoảng cách</li></ul>
+                </div>
+                <div class="mindmap__branch">
+                  <div class="mindmap__branch-title">Hội nhập kinh tế quốc tế</div>
+                  <ul class="mindmap__branch-items"><li>Khái niệm &amp; tính tất yếu (xu thế toàn cầu hóa)</li><li>Tác động: Tích cực >< Tiêu cực</li><li>Độc lập tự chủ ←→ Hội nhập (biện chứng)</li><li>Phương hướng nâng cao hiệu quả</li></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-end__section">
+          <h4 class="chapter-end__title">📋 Bảng tóm tắt Chương 6</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Khái niệm</th><th>Định nghĩa</th></tr></thead>
+              <tbody>
+                <tr><td>Công nghiệp hóa, hiện đại hóa</td><td>Chuyển đổi căn bản, toàn diện hoạt động SX-KD-quản lý từ LĐ thủ công sang công nghệ tiên tiến, hiện đại</td></tr>
+                <tr><td>Cách mạng công nghiệp</td><td>Bước nhảy vọt về chất trình độ tư liệu lao động, dựa trên phát minh đột phá</td></tr>
+                <tr><td>Hội nhập kinh tế quốc tế</td><td>Quá trình gắn kết nền KT quốc gia với KT thế giới, chia sẻ lợi ích &amp; tuân thủ chuẩn mực chung</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TỔNG KẾT TOÀN MÔN ===================== -->
+    <section class="course-summary" id="tong-ket">
+      <h2 class="course-summary__title">🎓 TỔNG KẾT TOÀN MÔN — BẢN ĐỒ LOGIC XUYÊN SUỐT</h2>
+      <div class="course-summary__flow">
+        <div class="flow-step"><span class="flow-step__num">1</span><span class="flow-step__text">Ch.1 Nhập môn (đối tượng, PP, chức năng KTCT)</span></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-step"><span class="flow-step__num">2</span><span class="flow-step__text">Ch.2 Lý luận GIÁ TRỊ (hàng hóa, lao động 2 mặt, tiền tệ, quy luật giá trị)</span></div>
+        <div class="flow-arrow">↓ (giá trị → giá trị thặng dư)</div>
+        <div class="flow-step"><span class="flow-step__num">3</span><span class="flow-step__text">Ch.3 Lý luận GIÁ TRỊ THẶNG DƯ (T-H-T', sức lao động, c+v+m, p-z-R)</span></div>
+        <div class="flow-arrow">↓ (CNTB tự do cạnh tranh → CNTB độc quyền)</div>
+        <div class="flow-step"><span class="flow-step__num">4</span><span class="flow-step__text">Ch.4 ĐỘC QUYỀN (Lênin: 5 đặc điểm, ĐQ nhà nước, vai trò lịch sử CNTB)</span></div>
+        <div class="flow-arrow">↓ (vận dụng vào thực tiễn Việt Nam)</div>
+        <div class="flow-step"><span class="flow-step__num">5</span><span class="flow-step__text">Ch.5 KTTT ĐỊNH HƯỚNG XHCN ở Việt Nam (5 đặc trưng, quan hệ lợi ích)</span></div>
+        <div class="flow-arrow">↓ (con đường phát triển cụ thể)</div>
+        <div class="flow-step"><span class="flow-step__num">6</span><span class="flow-step__text">Ch.6 CNH-HĐH &amp; HỘI NHẬP KINH TẾ QUỐC TẾ của Việt Nam</span></div>
+      </div>
+
+      <div class="course-summary__tips">
+        <strong>💡 Mẹo ôn thi:</strong> Đề thi MLN122 thường ra dạng tự luận yêu cầu "phân tích + liên hệ thực tiễn/bản thân". Khi làm bài, luôn theo cấu trúc: (1) Định nghĩa/khái niệm chính xác → (2) Phân tích nội dung/đặc điểm → (3) Liên hệ thực tiễn Việt Nam hoặc bản thân (sinh viên, khởi nghiệp...). Các chương 3, 4, 5, 6 là trọng tâm nhất vì có nội dung liên hệ thực tiễn rõ ràng nhất.
+      </div>
+    </section>
+
+    <section class="chapter-end" style="margin-bottom:60px;">
+      <div class="chapter-end__section" style="margin-bottom:0;">
+        <h4 class="chapter-end__title">📌 Những nội dung cần ôn lại / dễ nhầm nhất (theo dõi tiến độ)</h4>
+        <ul class="checklist">
+          <li><span class="checklist__box" data-id="chk-1"></span><span>Phân biệt năng suất lao động vs cường độ lao động (Ch.2)</span></li>
+          <li><span class="checklist__box" data-id="chk-2"></span><span>Tư bản bất biến (c) vs tư bản khả biến (v) — chỉ v tạo ra m (Ch.3)</span></li>
+          <li><span class="checklist__box" data-id="chk-3"></span><span>3 phương pháp sản xuất giá trị thặng dư: tuyệt đối – tương đối – siêu ngạch (Ch.3)</span></li>
+          <li><span class="checklist__box" data-id="chk-4"></span><span>5 đặc điểm kinh tế của độc quyền theo Lênin (Ch.4)</span></li>
+          <li><span class="checklist__box" data-id="chk-5"></span><span>5 đặc trưng của KTTT định hướng XHCN ở Việt Nam (Ch.5)</span></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<button class="back-to-top" id="back-to-top" aria-label="Lên đầu trang">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
